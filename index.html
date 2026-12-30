@@ -36,12 +36,25 @@
     <!-- Real-time Anti-Magic Devil Power Canvas (black/crimson flames, arcs & spread) -->
     <canvas id="anti-magic-canvas" class="anti-magic-canvas" aria-hidden="true"></canvas>
 
-    <!-- Open Glowing Five-Leaf Grimoire (seamless vignette blend) -->
+    <!-- Open Glowing Five-Leaf Grimoire (fallback under YouTube clip) -->
     <div class="grimoire-open-stage" aria-hidden="true">
       <div class="grimoire-open-frame">
         <img src="images/grimoire-open.jpg" alt="" class="grimoire-open-img" decoding="sync">
       </div>
       <div class="grimoire-vignette"></div>
+    </div>
+
+    <!-- Embedded YouTube Clip (1:49 to 1:55) -->
+    <div class="loader-video-wrap" aria-hidden="true">
+      <iframe
+        id="loader-yt-iframe"
+        class="loader-yt-iframe"
+        src="https://www.youtube-nocookie.com/embed/BeuFlhSqqj8?start=109&amp;end=115&amp;autoplay=1&amp;mute=1&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;iv_load_policy=3&amp;disablekb=1&amp;enablejsapi=1"
+        title="Five-Leaf Grimoire opening clip"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin"
+        tabindex="-1"></iframe>
+      <div class="loader-video-vignette"></div>
     </div>
 
     <!-- Expanding anti-magic rings & full-screen ink wash -->
@@ -1168,7 +1181,7 @@
       };
 
       const START = performance.now();
-      const DURATION = 3250;
+      const DURATION = 6600; // Matches 1:49 (109s) -> 1:55 (115s) YouTube clip
 
       const tick = (now) => {
         if (done) return;
@@ -1177,7 +1190,7 @@
         if (barFill) barFill.style.transform = `scaleX(${p})`;
 
         if (elapsed > 260) loader.classList.add("is-opening");
-        if (elapsed > 1150) loader.classList.add("is-erupting");
+        if (elapsed > 4400) loader.classList.add("is-erupting");
 
         if (ctx && canvas) {
           const w = canvas.width;
