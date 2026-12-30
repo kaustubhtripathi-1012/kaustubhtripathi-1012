@@ -1,91 +1,84 @@
-<div align="center">
+<div align="left">
 
-<!-- 1. Header Banner -->
-<a href="https://kaustubhtripathi-1012.vercel.app">
-  <img src="./assets/header-banner.svg" alt="Kaustubh Tripathi — Full-Stack and Security Developer — Not giving up is my magic." width="100%" />
-</a>
-
-<br /><br />
-
-<!-- 2. Badges -->
 <p>
-  <a href="https://kaustubhtripathi-1012.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-kaustubhtripathi--1012.vercel.app-D7263D?style=for-the-badge&labelColor=16131A" alt="Portfolio" />
-  </a>
-  <a href="mailto:kaustubhtripathi1012@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kaustubhtripathi1012%40gmail.com-C9A45C?style=for-the-badge&labelColor=16131A&logo=gmail&logoColor=EDE6DA" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/kt-kaustubh-tripathi/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-C9A45C?style=for-the-badge&labelColor=16131A&logo=linkedin&logoColor=EDE6DA" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/kaustubhtripathi-1012">
-    <img src="https://img.shields.io/badge/GitHub-kaustubhtripathi--1012-D7263D?style=for-the-badge&labelColor=16131A&logo=github&logoColor=EDE6DA" alt="GitHub" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=kaustubhtripathi-1012&style=flat-square&color=dc2626&label=Profile+Views" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open_to-Internships_%26_Collaboration-22c55e?style=flat-square" alt="Open to Internships and Collaboration" />
+  <a href="https://kaustubhtripathi-1012.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-d4a64a?style=flat-square" alt="Live Portfolio" /></a>
 </p>
 
-<br />
-<img src="./assets/section-divider.svg" alt="" width="100%" />
+## Kaustubh Tripathi
+**Full-Stack Web & Security Developer — Mumbai, India**
 
-<!-- 3. About -->
-## About
+🟢 &nbsp;Currently studying **B.Sc. Computer Science (Sem VI — 2027)** at **Shankar Narayan College of Arts and Commerce**
 
-**B.Sc. Computer Science** student at **Shankar Narayan College**, Mumbai — graduating in **2027**.
+📬 &nbsp;[kaustubhtripathi1012@gmail.com](mailto:kaustubhtripathi1012@gmail.com) &nbsp;·&nbsp; 🌐 &nbsp;[kaustubhtripathi-1012.vercel.app](https://kaustubhtripathi-1012.vercel.app/) &nbsp;·&nbsp; 💬 Ask me about **Web Dev & Browser Cryptography**
 
-I build full-stack web applications, browser-based cryptography tools, and interactive learning experiences. Currently **open to internships** and practical engineering collaborations.
+---
 
-<br />
-<img src="./assets/section-divider.svg" alt="" width="100%" />
+### Connect
 
-<!-- 4. Project Cards -->
-## Selected Projects
+[![Portfolio](https://img.shields.io/badge/Portfolio-08060a?style=flat-square&logo=googlechrome&logoColor=d4a64a)](https://kaustubhtripathi-1012.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kt-kaustubh-tripathi/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kaustubhtripathi-1012)
+[![Email](https://img.shields.io/badge/Email-dc2626?style=flat-square&logo=gmail&logoColor=white)](mailto:kaustubhtripathi1012@gmail.com)
 
-<p align="center">
-  <a href="https://secure-message-and-image.vercel.app/">
-    <img src="./assets/card-securevault.svg" alt="SecureVault — End-to-end encrypted messaging and image exchange" width="440" />
-  </a>
-  &nbsp;
-  <a href="https://coding-through-games-and-activities.vercel.app">
-    <img src="./assets/card-coding-games.svg" alt="Coding through Games — Gamified coding platform with 5 worlds and 25 levels" width="440" />
-  </a>
-  &nbsp;
-  <a href="https://google-response-build.vercel.app">
-    <img src="./assets/card-google-forms.svg" alt="Google Response Build — Next.js and TypeScript Google Forms parser" width="440" />
-  </a>
-</p>
+---
 
-<p align="center">
-  <sub>
-    <a href="https://secure-message-and-image.vercel.app/">SecureVault ↗</a> &nbsp;·&nbsp;
-    <a href="https://coding-through-games-and-activities.vercel.app">Coding through Games ↗</a> &nbsp;·&nbsp;
-    <a href="https://google-response-build.vercel.app">Google Response Build ↗</a>
-  </sub>
-</p>
+### Tech Stack
 
-<br />
-<img src="./assets/section-divider.svg" alt="" width="100%" />
+**Web & Frontend**
 
-<!-- 5. Skills Grid -->
-## Skills
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<img src="./assets/skills-grid.svg" alt="Skills: HTML5, CSS3, JavaScript, TypeScript, Next.js, Web Crypto, Git, Vercel" width="100%" />
+**Security & Privacy**
 
-<br /><br />
-<img src="./assets/section-divider.svg" alt="" width="100%" />
+![Web Crypto](https://img.shields.io/badge/Web_Crypto_API-dc2626?style=flat-square&logo=lock&logoColor=white)
+![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-7f1d1d?style=flat-square&logo=shield&logoColor=white)
+![PBKDF2](https://img.shields.io/badge/PBKDF2-d4a64a?style=flat-square&logo=key&logoColor=08060a)
 
-<!-- 6. Contact Footer -->
-## Contact
+**Tools & Deployment**
 
-<a href="mailto:kaustubhtripathi1012@gmail.com">
-  <img src="./assets/footer-banner.svg" alt="Let's build something meaningful — Open to internships, Mumbai, India, kaustubhtripathi1012@gmail.com" width="100%" />
-</a>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-<br /><br />
+---
 
-<p align="center">
-  <a href="https://kaustubhtripathi-1012.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="mailto:kaustubhtripathi1012@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kt-kaustubh-tripathi/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/kaustubhtripathi-1012">GitHub</a>
-</p>
+### Featured Projects
+
+| Project | Category | Links |
+| --- | --- | --- |
+| **SecureVault** | End-to-End Encrypted Messaging & Image Exchange | [Live Demo](https://secure-message-and-image.vercel.app/) · [Source](https://github.com/kaustubhtripathi-1012/secure_message-and-image) |
+| **Coding through Games** | Gamified Learning Platform (5 Worlds, 25 Levels) | [Live Demo](https://coding-through-games-and-activities.vercel.app) · [Source](https://github.com/kaustubhtripathi-1012/Coding-through-Games-and-Activities) |
+| **Google Response Build** | Next.js & TypeScript Form Parser & Tracker | [Live Demo](https://google-response-build.vercel.app) · [Source](https://github.com/kaustubhtripathi-1012/google-response-build) |
+| **Secure Shield** | AES-256-GCM Encryption Suite & Android Build | [Live Demo](https://kaustubhtripathi-1012.github.io/secure-encrypt-decrypt/) · [Source](https://github.com/kaustubhtripathi-1012/secure-encrypt-decrypt) |
+| **CipherVault** | Relational Message Vault & Verified Export | [Live Demo](https://kaustubhtripathi-1012.github.io/secure-platfrom/) · [Source](https://github.com/kaustubhtripathi-1012/secure-platfrom) |
+
+---
+
+### GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaustubhtripathi-1012&show_icons=true&hide_title=true&hide_border=true&bg_color=08060a&text_color=c9bcc1&icon_color=dc2626&rank_icon=github">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=kaustubhtripathi-1012&show_icons=true&hide_title=true&hide_border=true&bg_color=ffffff&text_color=555555&icon_color=dc2626&rank_icon=github" alt="GitHub stats">
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kaustubhtripathi-1012&layout=compact&hide_title=true&hide_border=true&bg_color=08060a&text_color=c9bcc1">
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs?username=kaustubhtripathi-1012&layout=compact&hide_title=true&hide_border=true&bg_color=ffffff&text_color=555555" alt="Top languages">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kaustubhtripathi-1012&hide_border=true&background=08060a&ring=dc2626&fire=d4a64a&currStreakLabel=d4a64a&sideLabels=c9bcc1&dates=8b7f84&currStreakNum=ffffff&sideNums=ffffff">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaustubhtripathi-1012&hide_border=true&background=ffffff&ring=dc2626&fire=d4a64a&currStreakLabel=dc2626&sideLabels=64748b&dates=94a3b8&currStreakNum=0f172a&sideNums=0f172a" alt="GitHub Streak">
+</picture>
+
+---
+
+*⚡ "Not giving up is my magic."*
 
 </div>
