@@ -314,24 +314,7 @@ to{opacity:1;transform:translateY(0);}
 .footer-inner{flex-direction:column;align-items:flex-start;}
 }
 body.is-loading{overflow:hidden;}
-.gseq-loader{position:fixed;inset:0;z-index:9999;background:#040206;overflow:hidden;transition:opacity 720ms cubic-bezier(0.22,1,0.36,1),visibility 720ms ease;}
-.gseq-loader.is-done{opacity:0;visibility:hidden;pointer-events:none;}
-.gseq-frames{position:absolute;inset:0;display:grid;place-items:center;z-index:1;}
-.gseq-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transform:scale(1.04);filter:contrast(1.1) saturate(1.22);transition:transform 1400ms cubic-bezier(0.22,1,0.36,1),filter 700ms ease;}
-.gseq-loader.scene-2 .gseq-img{transform:scale(1.1);filter:contrast(1.16) saturate(1.32) brightness(1.08);}
-.gseq-loader.scene-3 .gseq-img{transform:scale(1.16);filter:contrast(1.2) saturate(1.38) brightness(1.14);}
-.gseq-loader.is-bursting .gseq-img{transform:scale(1.34);filter:brightness(1.42) contrast(1.28) saturate(1.5);}
-.gseq-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;}
-.gseq-vignette{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 40%,rgba(8,3,10,0.56) 76%,#040206 100%);}
-.gseq-burst{position:absolute;top:50%;left:50%;width:24vmax;height:24vmax;z-index:4;border-radius:50%;transform:translate(-50%,-50%) scale(0);opacity:0;pointer-events:none;background:radial-gradient(circle,rgba(255,28,66,0.9) 0%,rgba(180,14,42,0.72) 32%,rgba(5,2,8,0.96) 68%,#040206 100%);}
-.gseq-loader.is-bursting .gseq-burst{animation:gseqWave 950ms cubic-bezier(0.16,1,0.3,1) forwards;}
-@keyframes gseqWave{0%{opacity:0;transform:translate(-50%,-50%) scale(0.08);}
-40%{opacity:0.95;transform:translate(-50%,-50%) scale(4.5);}
-100%{opacity:0;transform:translate(-50%,-50%) scale(8.5);}
-}
-.gseq-hud{position:absolute;left:50%;bottom:2.3rem;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:0.55rem;width:min(82vw,24rem);pointer-events:none;}
-.gseq-caption{font-family:var(--font-mono);font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:#f5c76b;text-shadow:0 2px 14px rgba(0,0,0,0.95);}
-.gseq-bar{width:100%;height:3px;background:rgba(255,255,255,0.16);border-radius:99px;overflow:hidden;}
-.gseq-bar span{display:block;width:100%;height:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#7f1d1d,#ef4444,#f5c76b);box-shadow:0 0 12px rgba(239,68,68,0.85);}
-@media (prefers-reduced-motion:reduce){.gseq-loader{display:none !important;}
-}
+.gif-loader{position:fixed;inset:0;z-index:9999;background:#040206;display:grid;place-items:center;transition:opacity 550ms ease,visibility 550ms ease;}
+.gif-loader img{width:100%;height:100%;object-fit:cover;}
+.gif-loader.is-done{opacity:0;visibility:hidden;pointer-events:none;}
+@media (prefers-reduced-motion:reduce){.gif-loader{display:none !important;}body::before{background-image:var(--color-overlay),url("images/grimoire-bg-poster.jpg");}}
