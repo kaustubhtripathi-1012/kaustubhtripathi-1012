@@ -3,7 +3,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=kaustubhtripathi-1012&style=flat-square&color=dc2626&label=Profile+Views" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Open_to-Internships_%26_Collaboration-22c55e?style=flat-square" alt="Open to Internships and Collaboration" />
-  <a href="https://kaustubhtripathi-1012.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live-d4a64a?style=flat-square" alt="Live Portfolio" /></a>
+  <a href="https://kaustubhtripathi-1012.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-d4a64a?style=flat-square" alt="Live Portfolio" /></a>
 </p>
 
 ## Kaustubh Tripathi
@@ -11,13 +11,13 @@
 
 🟢 &nbsp;Currently studying **B.Sc. Computer Science (Sem VI — 2027)** at **Shankar Narayan College of Arts and Commerce**
 
-📬 &nbsp;[kaustubhtripathi1012@gmail.com](mailto:kaustubhtripathi1012@gmail.com) &nbsp;·&nbsp; 🌐 &nbsp;[kaustubhtripathi-1012.github.io](https://kaustubhtripathi-1012.github.io/) &nbsp;·&nbsp; 💬 Ask me about **Web Dev & Browser Cryptography**
+📬 &nbsp;[kaustubhtripathi1012@gmail.com](mailto:kaustubhtripathi1012@gmail.com) &nbsp;·&nbsp; 🌐 &nbsp;[kaustubhtripathi-1012.vercel.app](https://kaustubhtripathi-1012.vercel.app/) &nbsp;·&nbsp; 💬 Ask me about **Web Dev & Browser Cryptography**
 
 ---
 
 ### Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-08060a?style=flat-square&logo=googlechrome&logoColor=d4a64a)](https://kaustubhtripathi-1012.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-08060a?style=flat-square&logo=googlechrome&logoColor=d4a64a)](https://kaustubhtripathi-1012.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kt-kaustubh-tripathi/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kaustubhtripathi-1012)
 [![Email](https://img.shields.io/badge/Email-dc2626?style=flat-square&logo=gmail&logoColor=white)](mailto:kaustubhtripathi1012@gmail.com)
