@@ -28,7 +28,57 @@
   </script>
 </head>
 
-<body id="top">
+<body id="top" class="is-loading">
+  <!-- Full-Screen Five-Leaf Grimoire Opening Preloader -->
+  <div id="grimoire-loader" class="grimoire-loader" role="presentation">
+    <div class="loader-backdrop"></div>
+    <!-- Anti-magic energy surge spreading across the entire viewport -->
+    <div class="devil-aura" aria-hidden="true">
+      <div class="devil-ring ring-1"></div>
+      <div class="devil-ring ring-2"></div>
+      <div class="devil-ring ring-3"></div>
+      <div class="devil-rays"></div>
+      <div class="devil-tendrils">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="devil-wash"></div>
+    </div>
+
+    <!-- 3D Five-Leaf Grimoire Book -->
+    <div class="grimoire-stage" aria-hidden="true">
+      <div class="grimoire-book">
+        <div class="grimoire-back"></div>
+        <div class="grimoire-pages">
+          <div class="page-core-glow"></div>
+          <svg class="page-sigil" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="46" stroke="#D7263D" stroke-width="1.2" stroke-dasharray="4 4"/>
+            <circle cx="60" cy="60" r="34" stroke="#C9A45C" stroke-width="0.9"/>
+            <polygon points="60,18 96,60 60,102 24,60" stroke="#D7263D" stroke-width="1"/>
+            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9"/>
+            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(72 60 60)"/>
+            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(144 60 60)"/>
+            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(216 60 60)"/>
+            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(288 60 60)"/>
+            <circle cx="60" cy="60" r="4.5" fill="#EDE6DA"/>
+          </svg>
+        </div>
+        <div class="grimoire-page-flip"></div>
+        <div class="grimoire-front">
+          <div class="cover-border">
+            <img src="images/bc-grimoire-emblem.svg" alt="" width="96" height="96">
+            <span class="cover-label">FIVE-LEAF GRIMOIRE</span>
+          </div>
+        </div>
+        <div class="grimoire-spine"></div>
+      </div>
+      <p class="loader-caption"><span lang="ja">五つ葉の魔導書</span> &middot; Anti-Magic Awakening</p>
+    </div>
+
+    <button type="button" id="skip-loader" class="skip-loader" aria-label="Skip opening animation">Skip Intro</button>
+  </div>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="embers" aria-hidden="true">
     <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -1049,6 +1099,34 @@
   </footer>
 
   <script>
+    // Five-Leaf Grimoire Opening + Anti-Magic Spread Loader
+    (function () {
+      const loader = document.getElementById("grimoire-loader");
+      const skipBtn = document.getElementById("skip-loader");
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let done = false;
+      const finish = () => {
+        if (done || !loader) return;
+        done = true;
+        loader.classList.add("is-done");
+        document.body.classList.remove("is-loading");
+        setTimeout(() => { loader.remove(); }, 650);
+      };
+      if (!loader || reduced) {
+        document.body.classList.remove("is-loading");
+        loader?.remove();
+        return;
+      }
+      skipBtn?.addEventListener("click", finish);
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") finish(); });
+      // Timeline: float (0ms) -> open cover (480ms) -> devil energy surge (1050ms) -> reveal page (2450ms)
+      requestAnimationFrame(() => {
+        setTimeout(() => loader.classList.add("is-opening"), 480);
+        setTimeout(() => loader.classList.add("is-erupting"), 1050);
+        setTimeout(finish, 2450);
+      });
+    })();
+
     // Mobile menu
     const btn = document.querySelector(".menu-toggle"), nav = document.getElementById("primary-nav");
     const setOpen = (o) => { btn?.setAttribute("aria-expanded", String(o)); nav?.classList.toggle("is-open", o); };
