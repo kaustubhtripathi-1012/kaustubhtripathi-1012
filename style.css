@@ -21,7 +21,7 @@
   --color-chip-bg: rgba(255, 255, 255, 0.04);
   --color-code-bg: rgba(220, 38, 38, 0.18);
   --color-code-ink: #fecaca;
-  --color-overlay: radial-gradient(circle at 18% 12%, rgba(220, 38, 38, 0.22), transparent 46%), radial-gradient(circle at 86% 84%, rgba(212, 166, 74, 0.14), transparent 48%), linear-gradient(180deg, rgba(8, 6, 10, 0.44) 0%, rgba(10, 7, 13, 0.58) 100%);
+  --color-overlay: radial-gradient(circle at 18% 12%, rgba(220, 38, 38, 0.14), transparent 46%), radial-gradient(circle at 86% 84%, rgba(212, 166, 74, 0.1), transparent 48%), linear-gradient(180deg, rgba(8, 6, 10, 0.5) 0%, rgba(10, 7, 13, 0.58) 100%);
   --bg-pattern: url("images/grimoire-bg-poster.jpg");
   --font-display: "Cinzel", Georgia, serif;
   --font-title: "Oswald", Impact, "Arial Narrow", sans-serif;
