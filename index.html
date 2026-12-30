@@ -24,7 +24,7 @@ document.documentElement.dataset.theme = "dark";
 </head>
 <body id="top" class="is-loading">
 <div id="grimoire-seq-loader" class="gseq-loader" role="presentation">
-<div class="gseq-frames" aria-hidden="true"><img src="images/grimoire-bg.gif" alt="" class="gseq-img is-active" decoding="sync"></div> <canvas id="gseq-canvas" class="gseq-canvas" aria-hidden="true"></canvas>
+<div class="gseq-frames" aria-hidden="true"><img src="images/loader-grimoire.jpg" alt="" class="gseq-img is-active" decoding="sync"></div> <canvas id="gseq-canvas" class="gseq-canvas" aria-hidden="true"></canvas>
 <div class="gseq-vignette" aria-hidden="true">
 </div>
 <div class="gseq-burst" aria-hidden="true">
@@ -32,7 +32,7 @@ document.documentElement.dataset.theme = "dark";
 <div class="gseq-hud" aria-hidden="true"> <p class="gseq-caption" id="gseq-caption"><span lang="ja">五つ葉の魔導書</span> &middot; Awakening</p>
 <div class="gseq-bar"><span id="gseq-bar-fill"></span>
 </div>
-</div> <button type="button" id="gseq-skip" class="gseq-skip" aria-label="Skip opening animation">Skip Intro</button>
+</div> 
 </div> <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="embers" aria-hidden="true"> <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
 </div>
@@ -421,7 +421,6 @@ document.documentElement.dataset.theme = "dark";
 <script>
 (function () {
 const loader = document.getElementById("grimoire-seq-loader");
-const skipBtn = document.getElementById("gseq-skip");
 const canvas = document.getElementById("gseq-canvas");
 const barFill = document.getElementById("gseq-bar-fill");
 const caption = document.getElementById("gseq-caption");
@@ -441,7 +440,6 @@ document.body.classList.remove("is-loading");
 loader?.remove();
 return;
 }
-skipBtn?.addEventListener("click", finish);
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") finish(); });
 const ctx = canvas?.getContext("2d");
 const resize = () => {

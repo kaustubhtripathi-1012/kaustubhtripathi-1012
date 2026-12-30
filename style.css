@@ -333,7 +333,5 @@ body.is-loading{overflow:hidden;}
 .gseq-caption{font-family:var(--font-mono);font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;color:#f5c76b;text-shadow:0 2px 14px rgba(0,0,0,0.95);}
 .gseq-bar{width:100%;height:3px;background:rgba(255,255,255,0.16);border-radius:99px;overflow:hidden;}
 .gseq-bar span{display:block;width:100%;height:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#7f1d1d,#ef4444,#f5c76b);box-shadow:0 0 12px rgba(239,68,68,0.85);}
-.gseq-skip{position:absolute;right:1.25rem;bottom:1.25rem;z-index:6;padding:0.48rem 1rem;background:rgba(11,10,13,0.84);border:1px solid rgba(201,164,92,0.55);color:#f4f1ee;font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;clip-path:var(--chamfer-sm);transition:background-color 200ms ease,border-color 200ms ease;}
-.gseq-skip:hover{background:rgba(220,38,38,0.32);border-color:var(--color-crimson-bright);}
 @media (prefers-reduced-motion:reduce){.gseq-loader{display:none !important;}
 }
