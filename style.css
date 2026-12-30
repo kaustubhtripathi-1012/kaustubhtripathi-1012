@@ -2217,3 +2217,170 @@ html[data-theme="light"] .site-footer {
   }
 }
 
+
+/* ==========================================================================
+   Cinematic 5-Scene Five-Leaf Grimoire Opening + Live Anti-Magic Spread
+   ========================================================================== */
+body.is-loading {
+  overflow: hidden;
+}
+
+.gseq-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #040206;
+  overflow: hidden;
+  transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1), visibility 720ms ease;
+}
+
+.gseq-loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gseq-frames {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+}
+
+.gseq-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.02);
+  filter: contrast(1.08) saturate(1.16);
+  transition: opacity 620ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1250ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 600ms ease;
+}
+
+.gseq-loader.scene-1 .gseq-img.s1 { opacity: 1; transform: scale(1.07); }
+.gseq-loader.scene-2 .gseq-img.s2 { opacity: 1; transform: scale(1.09); }
+.gseq-loader.scene-3 .gseq-img.s3 { opacity: 1; transform: scale(1.12); filter: contrast(1.15) saturate(1.3); }
+.gseq-loader.scene-4 .gseq-img.s4 { opacity: 1; transform: scale(1.15); filter: contrast(1.2) saturate(1.4) brightness(1.12); }
+.gseq-loader.scene-5 .gseq-img.s5 { opacity: 1; transform: scale(1.18); filter: contrast(1.18) saturate(1.36) brightness(1.15); }
+
+.gseq-loader.is-bursting .gseq-img.s5 {
+  transform: scale(1.36);
+  filter: brightness(1.45) contrast(1.28) saturate(1.5);
+}
+
+.gseq-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.gseq-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(8, 3, 10, 0.56) 76%, #040206 100%);
+}
+
+/* Expanding full-screen black/crimson energy wave at the climax */
+.gseq-burst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 24vmax;
+  height: 24vmax;
+  z-index: 4;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 28, 66, 0.9) 0%, rgba(180, 14, 42, 0.72) 32%, rgba(5, 2, 8, 0.96) 68%, #040206 100%);
+}
+
+.gseq-loader.is-bursting .gseq-burst {
+  animation: gseqWave 950ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes gseqWave {
+  0%   { opacity: 0; transform: translate(-50%, -50%) scale(0.08); }
+  40%  { opacity: 0.95; transform: translate(-50%, -50%) scale(4.5); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(8.5); }
+}
+
+.gseq-hud {
+  position: absolute;
+  left: 50%;
+  bottom: 2.3rem;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  width: min(82vw, 24rem);
+  pointer-events: none;
+}
+
+.gseq-caption {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f5c76b;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.95);
+}
+
+.gseq-bar {
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.gseq-bar span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #7f1d1d, #ef4444, #f5c76b);
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.85);
+}
+
+.gseq-skip {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 6;
+  padding: 0.48rem 1rem;
+  background: rgba(11, 10, 13, 0.84);
+  border: 1px solid rgba(201, 164, 92, 0.55);
+  color: #f4f1ee;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  clip-path: var(--chamfer-sm);
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.gseq-skip:hover {
+  background: rgba(220, 38, 38, 0.32);
+  border-color: var(--color-crimson-bright);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gseq-loader {
+    display: none !important;
+  }
+}

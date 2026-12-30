@@ -28,7 +28,33 @@
   </script>
 </head>
 
-<body id="top">
+<body id="top" class="is-loading">
+  <!-- Cinematic 5-Scene Five-Leaf Grimoire Opening + Anti-Magic Spread -->
+  <div id="grimoire-seq-loader" class="gseq-loader" role="presentation">
+    <!-- Seamless multi-scene image stack using all 5 attached grimoire assets -->
+    <div class="gseq-frames" aria-hidden="true">
+      <img src="images/grimoire-seq-1.jpg" alt="" class="gseq-img s1" decoding="sync">
+      <img src="images/grimoire-seq-4.jpg" alt="" class="gseq-img s2" decoding="sync">
+      <img src="images/grimoire-seq-3.jpg" alt="" class="gseq-img s3" decoding="sync">
+      <img src="images/grimoire-seq-5.jpg" alt="" class="gseq-img s4" decoding="sync">
+      <img src="images/grimoire-seq-2.jpg" alt="" class="gseq-img s5" decoding="sync">
+    </div>
+
+    <!-- Real-time Anti-Magic Devil Power Canvas (black/crimson flames & lightning) -->
+    <canvas id="gseq-canvas" class="gseq-canvas" aria-hidden="true"></canvas>
+
+    <!-- Full-screen anti-magic vignette & crimson-black energy burst -->
+    <div class="gseq-vignette" aria-hidden="true"></div>
+    <div class="gseq-burst" aria-hidden="true"></div>
+
+    <!-- Minimal HUD & Skip button -->
+    <div class="gseq-hud" aria-hidden="true">
+      <p class="gseq-caption" id="gseq-caption"><span lang="ja">五つ葉の魔導書</span> &middot; Awakening</p>
+      <div class="gseq-bar"><span id="gseq-bar-fill"></span></div>
+    </div>
+    <button type="button" id="gseq-skip" class="gseq-skip" aria-label="Skip opening animation">Skip Intro</button>
+  </div>
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="embers" aria-hidden="true">
     <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -1049,6 +1075,173 @@
   </footer>
 
   <script>
+    // Cinematic 5-Scene Five-Leaf Grimoire Opening + Live Anti-Magic Spread
+    (function () {
+      const loader = document.getElementById("grimoire-seq-loader");
+      const skipBtn = document.getElementById("gseq-skip");
+      const canvas = document.getElementById("gseq-canvas");
+      const barFill = document.getElementById("gseq-bar-fill");
+      const caption = document.getElementById("gseq-caption");
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let done = false;
+      let rafId = 0;
+
+      const finish = () => {
+        if (done || !loader) return;
+        done = true;
+        cancelAnimationFrame(rafId);
+        loader.classList.add("is-done");
+        document.body.classList.remove("is-loading");
+        setTimeout(() => loader.remove(), 750);
+      };
+
+      if (!loader || reduced) {
+        document.body.classList.remove("is-loading");
+        loader?.remove();
+        return;
+      }
+
+      skipBtn?.addEventListener("click", finish);
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") finish(); });
+
+      const ctx = canvas?.getContext("2d");
+      const resize = () => {
+        if (!canvas) return;
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      };
+      resize();
+      window.addEventListener("resize", resize);
+
+      const particles = [];
+      const spawn = (w, h, power) => {
+        const cx = w * 0.5;
+        const cy = h * 0.5;
+        const n = Math.floor(3 + power * 14);
+        for (let i = 0; i < n; i++) {
+          const a = Math.random() * Math.PI * 2;
+          const sp = (1.2 + Math.random() * 6.2) * (0.35 + power * 1.3);
+          const isBlack = Math.random() < 0.48;
+          particles.push({
+            x: cx + (Math.random() - 0.5) * Math.min(w, 380) * 0.45,
+            y: cy + (Math.random() - 0.5) * Math.min(h, 260) * 0.45,
+            vx: Math.cos(a) * sp,
+            vy: Math.sin(a) * sp - (0.5 + Math.random() * 1.4),
+            r: (isBlack ? 18 : 7) + Math.random() * (isBlack ? 30 : 18) * (0.5 + power),
+            life: 1,
+            decay: 0.012 + Math.random() * 0.022,
+            isBlack,
+            isGold: !isBlack && Math.random() < 0.16
+          });
+        }
+      };
+
+      const drawArc = (w, h, power) => {
+        if (!ctx || power < 0.35 || Math.random() > 0.32 + power * 0.48) return;
+        const cx = w * 0.5;
+        const cy = h * 0.5;
+        const a = Math.random() * Math.PI * 2;
+        const len = Math.max(w, h) * (0.2 + power * 0.6);
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        const segs = 9;
+        for (let i = 1; i <= segs; i++) {
+          const t = i / segs;
+          const j = (Math.random() - 0.5) * (24 + power * 60);
+          ctx.lineTo(
+            cx + Math.cos(a) * len * t - Math.sin(a) * j,
+            cy + Math.sin(a) * len * t + Math.cos(a) * j
+          );
+        }
+        ctx.strokeStyle = Math.random() < 0.38 ? "#050207" : "#ff1f42";
+        ctx.lineWidth = 1.6 + Math.random() * 2.8;
+        ctx.shadowColor = "#dc2626";
+        ctx.shadowBlur = 22;
+        ctx.globalAlpha = 0.55 + power * 0.45;
+        ctx.stroke();
+        ctx.restore();
+      };
+
+      const START = performance.now();
+      const DURATION = 4900;
+      const scenes = [
+        [0, "scene-1", "五つ葉の魔導書 · Awakening"],
+        [880, "scene-2", "五つ葉の魔導書 · Five-Leaf Seal"],
+        [1700, "scene-3", "五つ葉の魔導書 · Anti-Magic Flames"],
+        [2550, "scene-4", "五つ葉の魔導書 · Opening Grimoire"],
+        [3300, "scene-5", "五つ葉の魔導書 · Devil Power Unleashed"]
+      ];
+      let currentScene = "";
+
+      const tick = (now) => {
+        if (done) return;
+        const el = now - START;
+        const p = Math.min(1, el / DURATION);
+        if (barFill) barFill.style.transform = `scaleX(${p})`;
+
+        for (let i = scenes.length - 1; i >= 0; i--) {
+          if (el >= scenes[i][0]) {
+            if (currentScene !== scenes[i][1]) {
+              if (currentScene) loader.classList.remove(currentScene);
+              currentScene = scenes[i][1];
+              loader.classList.add(currentScene);
+              if (caption) {
+                const parts = scenes[i][2].split(" · ");
+                caption.innerHTML = `<span lang="ja">${parts[0]}</span> &middot; ${parts[1]}`;
+              }
+            }
+            break;
+          }
+        }
+        if (el >= 4050) loader.classList.add("is-bursting");
+
+        if (ctx && canvas) {
+          const w = canvas.width;
+          const h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+          const power = p < 0.35 ? 0.18 + p * 0.7 : Math.min(1, (p - 0.25) / 0.6);
+          spawn(w, h, power);
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const pt = particles[i];
+            pt.x += pt.vx;
+            pt.y += pt.vy;
+            pt.r *= 1.016;
+            pt.life -= pt.decay;
+            if (pt.life <= 0) { particles.splice(i, 1); continue; }
+            const g = ctx.createRadialGradient(pt.x, pt.y, 0, pt.x, pt.y, pt.r);
+            if (pt.isBlack) {
+              g.addColorStop(0, `rgba(4, 2, 7, ${pt.life * 0.92})`);
+              g.addColorStop(0.65, `rgba(180, 18, 44, ${pt.life * 0.52})`);
+              g.addColorStop(1, "rgba(220, 38, 38, 0)");
+            } else if (pt.isGold) {
+              g.addColorStop(0, `rgba(245, 199, 107, ${pt.life * 0.95})`);
+              g.addColorStop(0.5, `rgba(215, 38, 61, ${pt.life * 0.45})`);
+              g.addColorStop(1, "rgba(215, 38, 61, 0)");
+            } else {
+              g.addColorStop(0, `rgba(255, 32, 68, ${pt.life * 0.9})`);
+              g.addColorStop(0.5, `rgba(185, 14, 42, ${pt.life * 0.48})`);
+              g.addColorStop(1, "rgba(10, 4, 12, 0)");
+            }
+            ctx.fillStyle = g;
+            ctx.beginPath();
+            ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          drawArc(w, h, power);
+        }
+
+        if (el >= DURATION) {
+          window.removeEventListener("resize", resize);
+          finish();
+          return;
+        }
+        rafId = requestAnimationFrame(tick);
+      };
+
+      rafId = requestAnimationFrame(tick);
+    })();
+
     // Mobile menu
     const btn = document.querySelector(".menu-toggle"), nav = document.getElementById("primary-nav");
     const setOpen = (o) => { btn?.setAttribute("aria-expanded", String(o)); nav?.classList.toggle("is-open", o); };
