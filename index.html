@@ -29,51 +29,32 @@
 </head>
 
 <body id="top" class="is-loading">
-  <!-- Full-Screen Five-Leaf Grimoire Opening Preloader -->
+  <!-- Full-Screen Five-Leaf Grimoire Opening + Anti-Magic Spread Preloader -->
   <div id="grimoire-loader" class="grimoire-loader" role="presentation">
     <div class="loader-backdrop"></div>
-    <!-- Anti-magic energy surge spreading across the entire viewport -->
+
+    <!-- Real-time Anti-Magic Devil Power Canvas (black/crimson flames, arcs & spread) -->
+    <canvas id="anti-magic-canvas" class="anti-magic-canvas" aria-hidden="true"></canvas>
+
+    <!-- Open Glowing Five-Leaf Grimoire (seamless vignette blend) -->
+    <div class="grimoire-open-stage" aria-hidden="true">
+      <div class="grimoire-open-frame">
+        <img src="images/grimoire-open.jpg" alt="" class="grimoire-open-img" decoding="sync">
+      </div>
+      <div class="grimoire-vignette"></div>
+    </div>
+
+    <!-- Expanding anti-magic rings & full-screen ink wash -->
     <div class="devil-aura" aria-hidden="true">
       <div class="devil-ring ring-1"></div>
       <div class="devil-ring ring-2"></div>
       <div class="devil-ring ring-3"></div>
-      <div class="devil-rays"></div>
-      <div class="devil-tendrils">
-        <span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span>
-      </div>
       <div class="devil-wash"></div>
     </div>
 
-    <!-- 3D Five-Leaf Grimoire Book -->
-    <div class="grimoire-stage" aria-hidden="true">
-      <div class="grimoire-book">
-        <div class="grimoire-back"></div>
-        <div class="grimoire-pages">
-          <div class="page-core-glow"></div>
-          <svg class="page-sigil" viewBox="0 0 120 120" fill="none">
-            <circle cx="60" cy="60" r="46" stroke="#D7263D" stroke-width="1.2" stroke-dasharray="4 4"/>
-            <circle cx="60" cy="60" r="34" stroke="#C9A45C" stroke-width="0.9"/>
-            <polygon points="60,18 96,60 60,102 24,60" stroke="#D7263D" stroke-width="1"/>
-            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9"/>
-            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(72 60 60)"/>
-            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(144 60 60)"/>
-            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(216 60 60)"/>
-            <path d="M60 32 C68 46 68 54 60 60 C52 54 52 46 60 32Z" fill="#D7263D" opacity="0.9" transform="rotate(288 60 60)"/>
-            <circle cx="60" cy="60" r="4.5" fill="#EDE6DA"/>
-          </svg>
-        </div>
-        <div class="grimoire-page-flip"></div>
-        <div class="grimoire-front">
-          <div class="cover-border">
-            <img src="images/bc-grimoire-emblem.svg" alt="" width="96" height="96">
-            <span class="cover-label">FIVE-LEAF GRIMOIRE</span>
-          </div>
-        </div>
-        <div class="grimoire-spine"></div>
-      </div>
+    <div class="loader-hud" aria-hidden="true">
       <p class="loader-caption"><span lang="ja">五つ葉の魔導書</span> &middot; Anti-Magic Awakening</p>
+      <div class="loader-bar"><span id="loader-bar-fill"></span></div>
     </div>
 
     <button type="button" id="skip-loader" class="skip-loader" aria-label="Skip opening animation">Skip Intro</button>
@@ -1099,32 +1080,151 @@
   </footer>
 
   <script>
-    // Five-Leaf Grimoire Opening + Anti-Magic Spread Loader
+    // Five-Leaf Grimoire Opening + Live Canvas Anti-Magic Devil Power Spread
     (function () {
       const loader = document.getElementById("grimoire-loader");
       const skipBtn = document.getElementById("skip-loader");
+      const canvas = document.getElementById("anti-magic-canvas");
+      const barFill = document.getElementById("loader-bar-fill");
       const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       let done = false;
+      let rafId = 0;
+
       const finish = () => {
         if (done || !loader) return;
         done = true;
+        cancelAnimationFrame(rafId);
         loader.classList.add("is-done");
         document.body.classList.remove("is-loading");
-        setTimeout(() => { loader.remove(); }, 650);
+        setTimeout(() => { loader.remove(); }, 700);
       };
+
       if (!loader || reduced) {
         document.body.classList.remove("is-loading");
         loader?.remove();
         return;
       }
+
       skipBtn?.addEventListener("click", finish);
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") finish(); });
-      // Timeline: float (0ms) -> open cover (480ms) -> devil energy surge (1050ms) -> reveal page (2450ms)
-      requestAnimationFrame(() => {
-        setTimeout(() => loader.classList.add("is-opening"), 480);
-        setTimeout(() => loader.classList.add("is-erupting"), 1050);
-        setTimeout(finish, 2450);
-      });
+
+      // Canvas setup for churning black-and-crimson anti-magic flames + lightning
+      const ctx = canvas?.getContext("2d");
+      const resize = () => {
+        if (!canvas) return;
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      };
+      resize();
+      window.addEventListener("resize", resize);
+
+      const particles = [];
+      const spawn = (w, h, intensity) => {
+        const cx = w * 0.5;
+        const cy = h * 0.5;
+        const count = Math.floor(4 + intensity * 12);
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = (1.6 + Math.random() * 5.2) * (0.45 + intensity * 1.15);
+          const isBlack = Math.random() < 0.45;
+          particles.push({
+            x: cx + (Math.random() - 0.5) * Math.min(w, 340) * 0.55,
+            y: cy + (Math.random() - 0.5) * Math.min(h, 240) * 0.5,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - (0.6 + Math.random() * 1.6),
+            r: (isBlack ? 18 : 8) + Math.random() * (isBlack ? 28 : 16) * (0.6 + intensity),
+            life: 1,
+            decay: 0.014 + Math.random() * 0.022,
+            isBlack,
+            isGold: !isBlack && Math.random() < 0.14
+          });
+        }
+      };
+
+      const drawLightning = (w, h, intensity) => {
+        if (!ctx || Math.random() > 0.35 + intensity * 0.45) return;
+        const cx = w * 0.5;
+        const cy = h * 0.5;
+        const angle = Math.random() * Math.PI * 2;
+        const len = Math.max(w, h) * (0.22 + intensity * 0.55);
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        const segs = 9;
+        for (let i = 1; i <= segs; i++) {
+          const t = i / segs;
+          const jitter = (Math.random() - 0.5) * (28 + intensity * 54);
+          const px = cx + Math.cos(angle) * len * t - Math.sin(angle) * jitter;
+          const py = cy + Math.sin(angle) * len * t + Math.cos(angle) * jitter;
+          ctx.lineTo(px, py);
+        }
+        ctx.strokeStyle = Math.random() < 0.35 ? "#060308" : "#ff1f42";
+        ctx.lineWidth = 1.5 + Math.random() * 2.8;
+        ctx.shadowColor = "#dc2626";
+        ctx.shadowBlur = 20;
+        ctx.globalAlpha = 0.65 + intensity * 0.35;
+        ctx.stroke();
+        ctx.restore();
+      };
+
+      const START = performance.now();
+      const DURATION = 3250;
+
+      const tick = (now) => {
+        if (done) return;
+        const elapsed = now - START;
+        const p = Math.min(1, elapsed / DURATION);
+        if (barFill) barFill.style.transform = `scaleX(${p})`;
+
+        if (elapsed > 260) loader.classList.add("is-opening");
+        if (elapsed > 1150) loader.classList.add("is-erupting");
+
+        if (ctx && canvas) {
+          const w = canvas.width;
+          const h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+          const intensity = p < 0.35 ? p / 0.35 * 0.45 : Math.min(1, (p - 0.25) / 0.55);
+          spawn(w, h, intensity);
+
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const pt = particles[i];
+            pt.x += pt.vx;
+            pt.y += pt.vy;
+            pt.r *= 1.016;
+            pt.life -= pt.decay;
+            if (pt.life <= 0) { particles.splice(i, 1); continue; }
+            const g = ctx.createRadialGradient(pt.x, pt.y, 0, pt.x, pt.y, pt.r);
+            if (pt.isBlack) {
+              g.addColorStop(0, `rgba(4, 2, 7, ${pt.life * 0.92})`);
+              g.addColorStop(0.65, `rgba(180, 18, 44, ${pt.life * 0.55})`);
+              g.addColorStop(1, "rgba(220, 38, 38, 0)");
+            } else if (pt.isGold) {
+              g.addColorStop(0, `rgba(245, 199, 107, ${pt.life * 0.95})`);
+              g.addColorStop(0.5, `rgba(215, 38, 61, ${pt.life * 0.45})`);
+              g.addColorStop(1, "rgba(215, 38, 61, 0)");
+            } else {
+              g.addColorStop(0, `rgba(255, 38, 72, ${pt.life * 0.9})`);
+              g.addColorStop(0.5, `rgba(185, 14, 42, ${pt.life * 0.5})`);
+              g.addColorStop(1, "rgba(10, 4, 12, 0)");
+            }
+            ctx.fillStyle = g;
+            ctx.beginPath();
+            ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          drawLightning(w, h, intensity);
+        }
+
+        if (elapsed >= DURATION) {
+          window.removeEventListener("resize", resize);
+          finish();
+          return;
+        }
+        rafId = requestAnimationFrame(tick);
+      };
+
+      rafId = requestAnimationFrame(tick);
     })();
 
     // Mobile menu

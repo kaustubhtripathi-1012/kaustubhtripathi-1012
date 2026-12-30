@@ -2599,3 +2599,100 @@ body.is-loading {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   Upgraded Open Five-Leaf Grimoire Image + Live Canvas Anti-Magic Spread
+   ========================================================================== */
+.anti-magic-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.grimoire-open-stage {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: min(92vw, 46rem);
+  aspect-ratio: 16 / 9;
+  opacity: 0;
+  transform: scale(0.76);
+  transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1200ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 700ms ease;
+}
+
+.grimoire-loader.is-opening .grimoire-open-stage {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.grimoire-loader.is-erupting .grimoire-open-stage {
+  transform: scale(1.22);
+  filter: contrast(1.16) saturate(1.28) brightness(1.1);
+}
+
+.grimoire-open-frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 50%;
+  mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 44%, rgba(0, 0, 0, 0.55) 70%, transparent 98%);
+  -webkit-mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 44%, rgba(0, 0, 0, 0.55) 70%, transparent 98%);
+  box-shadow: 0 0 90px rgba(220, 38, 38, 0.5);
+}
+
+.grimoire-open-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: drop-shadow(0 0 36px rgba(255, 26, 60, 0.75));
+  animation: grimoirePulse 2.2s ease-in-out infinite;
+}
+
+@keyframes grimoirePulse {
+  0%, 100% { filter: brightness(0.95) saturate(1.12); transform: scale(1); }
+  50%      { filter: brightness(1.18) saturate(1.38); transform: scale(1.03); }
+}
+
+.grimoire-vignette {
+  position: absolute;
+  inset: -6%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 50%, transparent 38%, rgba(8, 3, 10, 0.65) 72%, #050307 100%);
+}
+
+.loader-hud {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  width: min(82vw, 22rem);
+}
+
+.loader-bar {
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  border-radius: 99px;
+}
+
+.loader-bar span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #7f1d1d, #ef4444, #f5c76b);
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.85);
+}
