@@ -30,7 +30,7 @@
   --container-max: 74rem;
   --chamfer-sm: polygon(0 8px, 8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px));
   --chamfer-md: polygon(0 12px, 12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px));
-  --transition: 270ms ease;
+  --transition: 20ms ease;
 }
 
 html[data-theme="light"] {
@@ -2257,51 +2257,84 @@ body.is-loading {
   height: 100dvh;
   z-index: 9999;
   background-color: #040206;
-  background-image: radial-gradient(circle at 50% 50%, rgba(220, 38, 38, 0.18) 0%, #040206 68%);
-  display: grid;
-  place-items: center;
-  padding: clamp(0.75rem, 3vw, 2rem);
+  background-image: radial-gradient(circle at 50% 48%, rgba(220, 38, 38, 0.2) 0%, #040206 66%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 4vw, 2.5rem);
   transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), visibility 600ms ease;
+}
+
+.gif-loader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 680px;
 }
 
 .gif-loader img {
   display: block;
-  width: min(82vw, 680px);
+  width: 100%;
   height: auto;
-  max-height: 76dvh;
+  max-height: 70dvh;
   aspect-ratio: 504 / 332;
   object-fit: contain;
   border-radius: 14px;
-  border: 1px solid rgba(212, 166, 74, 0.36);
+  border: 1px solid rgba(212, 166, 74, 0.4);
   box-shadow: 0 0 60px rgba(220, 38, 38, 0.38), 0 0 120px rgba(0, 0, 0, 0.92);
   animation: loaderGlow 2.2s ease-in-out infinite;
 }
 
+.gif-loader-label {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: clamp(0.68rem, 2.2vw, 0.8rem);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f5c76b;
+  text-align: center;
+  opacity: 0.9;
+}
+
 @media (max-width: 1023px) {
+  .gif-loader-inner {
+    max-width: 560px;
+  }
+
   .gif-loader img {
-    width: min(88vw, 580px);
-    max-height: 72dvh;
+    max-height: 66dvh;
   }
 }
 
 @media (max-width: 600px) {
   .gif-loader {
-    padding: 0.75rem;
+    padding: 1rem;
+  }
+
+  .gif-loader-inner {
+    max-width: 100%;
+    gap: 0.85rem;
   }
 
   .gif-loader img {
-    width: 94vw;
     max-width: 504px;
-    max-height: 62dvh;
+    max-height: 58dvh;
     border-radius: 12px;
   }
 }
 
 @media (max-height: 460px) {
+  .gif-loader-inner {
+    gap: 0.5rem;
+  }
+
   .gif-loader img {
     width: auto;
-    height: 82dvh;
-    max-width: 92vw;
+    height: 72dvh;
+    max-width: 90vw;
   }
 }
 
