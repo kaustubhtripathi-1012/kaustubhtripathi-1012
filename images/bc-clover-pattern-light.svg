@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <g id="cl">
+      <path d="M0 -3 C-5 -7 -9 -15 -3.5 -20 C-1 -22 0 -19 0 -17.5 C0 -19 1 -22 3.5 -20 C9 -15 5 -7 0 -3Z" transform="rotate(0)"/>
+      <path d="M0 -3 C-5 -7 -9 -15 -3.5 -20 C-1 -22 0 -19 0 -17.5 C0 -19 1 -22 3.5 -20 C9 -15 5 -7 0 -3Z" transform="rotate(72)"/>
+      <path d="M0 -3 C-5 -7 -9 -15 -3.5 -20 C-1 -22 0 -19 0 -17.5 C0 -19 1 -22 3.5 -20 C9 -15 5 -7 0 -3Z" transform="rotate(144)"/>
+      <path d="M0 -3 C-5 -7 -9 -15 -3.5 -20 C-1 -22 0 -19 0 -17.5 C0 -19 1 -22 3.5 -20 C9 -15 5 -7 0 -3Z" transform="rotate(216)"/>
+      <path d="M0 -3 C-5 -7 -9 -15 -3.5 -20 C-1 -22 0 -19 0 -17.5 C0 -19 1 -22 3.5 -20 C9 -15 5 -7 0 -3Z" transform="rotate(288)"/>
+      <circle r="3" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.2"/>
+    </g>
+  </defs>
+  <!-- Crisp grimoire diamond lattice -->
+  <path d="M80 0 L160 80 L80 160 L0 80 Z" fill="none" stroke="#94a3b8" stroke-width="0.9" opacity="0.45"/>
+  <circle cx="80" cy="80" r="32" fill="none" stroke="#a16207" stroke-width="0.85" stroke-dasharray="4 4" opacity="0.45"/>
+  <!-- Corner diamond sparkles -->
+  <g fill="#a16207" opacity="0.42">
+    <polygon points="80,14 82.8,20 80,26 77.2,20"/>
+    <polygon points="80,134 82.8,140 80,146 77.2,140"/>
+    <polygon points="14,80 20,77.2 26,80 20,82.8"/>
+    <polygon points="134,80 140,77.2 146,80 140,82.8"/>
+  </g>
+  <!-- Center five-leaf clover -->
+  <use href="#cl" transform="translate(80 80) scale(1.05)" fill="rgba(185,28,28,0.13)" stroke="rgba(153,27,27,0.34)" stroke-width="1"/>
+  <!-- Staggered seamless corner clovers -->
+  <use href="#cl" transform="translate(0 0) scale(0.78)" fill="rgba(161,98,7,0.11)" stroke="rgba(146,101,28,0.34)" stroke-width="1"/>
+  <use href="#cl" transform="translate(160 0) scale(0.78)" fill="rgba(161,98,7,0.11)" stroke="rgba(146,101,28,0.34)" stroke-width="1"/>
+  <use href="#cl" transform="translate(0 160) scale(0.78)" fill="rgba(161,98,7,0.11)" stroke="rgba(146,101,28,0.34)" stroke-width="1"/>
+  <use href="#cl" transform="translate(160 160) scale(0.78)" fill="rgba(161,98,7,0.11)" stroke="rgba(146,101,28,0.34)" stroke-width="1"/>
+</svg>

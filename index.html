@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Black Clover themed personal developer portfolio of Kaustubh Tripathi — B.Sc. Computer Science student building full-stack web apps, encrypted messaging platforms, and interactive learning games.">
+  <title>Kaustubh Tripathi — Five-Leaf Developer Grimoire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("kt-theme");
+        var theme = (saved === "light" || saved === "dark")
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="embers" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ======================================================================
+       Sticky Editorial Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Kaustubh Tripathi home">
+        <span class="brand-monogram" aria-hidden="true">
+          <img class="brand-clover" src="images/bc-clover-icon.svg" alt="" width="28" height="28">
+        </span>
+        <span class="brand-name">KAUSTUBH TRIPATHI <span class="brand-dot"></span></span>
+      </a>
+
+      <ul id="primary-nav" class="nav-links">
+        <li><a href="#about"><span class="nav-num">02</span> About</a></li>
+        <li><a href="#projects"><span class="nav-num">03</span> Work</a></li>
+        <li><a href="#record"><span class="nav-num">04</span> Record</a></li>
+        <li><a href="#skills"><span class="nav-num">05</span> Arsenal</a></li>
+        <li><a href="#beyond"><span class="nav-num">06</span> Beyond</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <div class="theme-toggle" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-set-theme="light" aria-label="Switch to light theme"
+            aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="theme-btn-label">Light</span>
+          </button>
+          <button type="button" class="theme-btn" data-set-theme="dark" aria-label="Switch to dark theme"
+            aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="theme-btn-label">Dark</span>
+          </button>
+        </div>
+        <a class="nav-cta" href="#contact">Connect</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Toggle navigation menu">
+          <span class="menu-bar" aria-hidden="true"></span><span class="menu-bar" aria-hidden="true"></span><span
+            class="menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         01 / Hero — Two-Column Editorial Split + Field Pass Card
+         ==================================================================== -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-meta-bar">
+          <div class="hero-meta-left">
+            <span class="mono-chip">KT</span>
+            <span class="mono-meta">Grimoire // kaustubhtripathi-1012</span>
+            <span class="mono-sep" aria-hidden="true">&middot;</span>
+            <span class="mono-meta">Mumbai, India</span>
+          </div>
+          <span class="mono-index">[ 01 / 07 ]</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-left">
+            <p class="hero-kicker">
+              <span class="chapter-num">01</span>
+              <span class="jp-tag" lang="ja">五つ葉の魔導書</span>
+              <span>FULL-STACK &amp; SECURITY DEVELOPER</span>
+            </p>
+            <h1 id="hero-title" class="hero-title">
+              <span class="hero-first">KAUSTUBH</span>
+              <span class="hero-last">TRIPATHI</span>
+            </h1>
+            <p class="hero-stack">B.Sc. Computer Science &middot; HTML/CSS &middot; JavaScript &middot; Next.js &middot;
+              Web Crypto</p>
+            <p class="hero-role">I design, build, and ship practical web applications, browser-based cryptography
+              suites, and interactive learning experiences — every project in this grimoire is deployed live.</p>
+            <p class="hero-quote">&ldquo;Not giving up is my magic.&rdquo;</p>
+
+            <div class="badge-bar" role="group" aria-label="Quick profile actions">
+              <a class="badge-btn badge-primary" href="#projects">Explore selected work <span
+                  aria-hidden="true">&rarr;</span></a>
+              <a class="badge-btn badge-gold" href="#contact">Connect directly</a>
+              <a class="badge-btn" href="#about">Read about me</a>
+            </div>
+
+            <dl class="hero-stats" aria-label="Portfolio summary">
+              <div class="hero-stat">
+                <dt>Live Projects</dt>
+                <dd>05</dd>
+              </div>
+              <div class="hero-stat">
+                <dt>Core Skills</dt>
+                <dd>05</dd>
+              </div>
+              <div class="hero-stat">
+                <dt>Graduation</dt>
+                <dd>2027</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-right" aria-label="Developer field pass">
+            <div class="field-pass grimoire-panel">
+              <div class="field-pass-head">
+                <span class="mono-meta">Field Pass // Mage</span>
+                <span class="mono-index">[ 01 ]</span>
+              </div>
+
+              <div class="field-pass-emblem">
+                <img class="hero-emblem" src="images/bc-grimoire-emblem.svg"
+                  alt="Animated Black Clover five-leaf clover grimoire emblem glowing in obsidian black, anti-magic crimson, and antique gold"
+                  width="220" height="220" decoding="async">
+              </div>
+
+              <div class="field-pass-id">
+                <div class="field-pass-mark">KT<span></span></div>
+                <div class="field-pass-sub">
+                  <p class="field-pass-role">Web &amp; Security Developer</p>
+                  <p class="field-pass-year">&rsquo;27</p>
+                </div>
+              </div>
+
+              <dl class="field-pass-specs">
+                <div>
+                  <dt>Base</dt>
+                  <dd>Mumbai, India</dd>
+                </div>
+                <div>
+                  <dt>Study</dt>
+                  <dd>B.Sc. Computer Science</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Web &middot; Crypto &middot; Games</dd>
+                </div>
+                <div>
+                  <dt>GitHub</dt>
+                  <dd>@kaustubhtripathi-1012</dd>
+                </div>
+                <div>
+                  <dt>Grimoire Ref</dt>
+                  <dd>KT-MUM-2026</dd>
+                </div>
+              </dl>
+
+              <a class="field-pass-foot" href="#contact">
+                <span>Edition 2026 &mdash; Email Direct</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-bottom-strip">
+          <div class="hero-pillars">
+            <a href="#projects"><span class="pillar-num">01</span> Web Cryptography</a>
+            <a href="#projects"><span class="pillar-num">02</span> Interactive Learning</a>
+            <a href="#projects"><span class="pillar-num">03</span> Full-Stack Apps</a>
+          </div>
+          <a class="scroll-hint" href="#about">Scroll to chapter 02 <span aria-hidden="true">&darr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 / About — Profile Notes, Layered Stack & 03 Principles
+         ==================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-banner">
+          <img class="banner-icon" src="images/bc-clover-icon.svg" alt="" width="36" height="36">
+          <span class="banner-num">02</span>
+          <h2>ABOUT ME</h2>
+          <span class="banner-jp" lang="ja" aria-hidden="true">紹介</span>
+        </div>
+
+        <div class="editorial-headline">
+          <h3>Building with <span class="accent-gold">clear intent.</span></h3>
+          <p class="editorial-kicker">less hype &mdash; more live deployed systems</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-sidebar">
+            <div class="grimoire-panel spec-panel">
+              <div class="panel-head-row">
+                <span class="mono-meta">Profile Notes</span>
+                <span class="mono-index">[ 02 ]</span>
+              </div>
+              <dl class="spec-list">
+                <div>
+                  <dt>Discipline</dt>
+                  <dd>Computer Science</dd>
+                </div>
+                <div>
+                  <dt>College</dt>
+                  <dd>Shankar Narayan College</dd>
+                </div>
+                <div>
+                  <dt>Progress</dt>
+                  <dd>Sem V done &middot; Sem VI</dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Mumbai, India</dd>
+                </div>
+                <div>
+                  <dt>Graduation</dt>
+                  <dd>2027</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="grimoire-panel stack-diagram">
+              <div class="panel-head-row">
+                <span class="mono-meta">System Stack // Layered View</span>
+                <span class="mono-index">[ 02 ]</span>
+              </div>
+              <ul class="stack-layers" aria-label="Architecture layers">
+                <li class="stack-layer">
+                  <span class="layer-num">04</span>
+                  <div>
+                    <strong>Deployment &amp; Git</strong>
+                    <span>Vercel &middot; GitHub Pages</span>
+                  </div>
+                </li>
+                <li class="stack-layer">
+                  <span class="layer-num">03</span>
+                  <div>
+                    <strong>Full-Stack &amp; Parsing</strong>
+                    <span>Next.js &middot; TypeScript &middot; Cheerio</span>
+                  </div>
+                </li>
+                <li class="stack-layer">
+                  <span class="layer-num">02</span>
+                  <div>
+                    <strong>Interactive Interfaces</strong>
+                    <span>HTML5 &middot; CSS3 &middot; ES6+</span>
+                  </div>
+                </li>
+                <li class="stack-layer is-active">
+                  <span class="layer-num">01</span>
+                  <div>
+                    <strong>Web Cryptography</strong>
+                    <span>SubtleCrypto &middot; AES-256-GCM &middot; PBKDF2</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-main">
+            <article class="grimoire-panel about-panel">
+              <p class="about-text">I&rsquo;m a <strong>B.Sc. Computer Science</strong> student at <strong>Shankar
+                  Narayan College of Arts and Commerce</strong> (Sem V completed, currently studying Sem VI &mdash;
+                2027). Like a mage refining a grimoire, I design, build, and ship practical software across
+                <strong>semantic HTML/CSS &amp; JavaScript</strong>, <strong>Next.js &amp; TypeScript</strong>, and
+                <strong>browser-based cryptography</strong>.
+              </p>
+              <p class="about-text">Every project showcased in this portfolio is deployed live online &mdash; from
+                zero-knowledge encrypted messaging and AES-256-GCM encryption suites to gamified learning platforms and
+                form parsing automation tools.</p>
+
+              <div class="principles-block">
+                <div class="panel-head-row">
+                  <span class="mono-meta">How I approach engineering</span>
+                  <span class="mono-index">03 Principles</span>
+                </div>
+                <div class="principles-grid">
+                  <div class="principle-card">
+                    <span class="mono-index">[ 01 ]</span>
+                    <h4>Security by design</h4>
+                    <p>Using browser-native <code>SubtleCrypto</code>, AES-256-GCM, and PBKDF2 so privacy happens
+                      client-side first.</p>
+                  </div>
+                  <div class="principle-card">
+                    <span class="mono-index">[ 02 ]</span>
+                    <h4>Ship live software</h4>
+                    <p>Moving past local demos by deploying every build to Vercel or GitHub Pages with clean source
+                      code.</p>
+                  </div>
+                  <div class="principle-card">
+                    <span class="mono-index">[ 03 ]</span>
+                    <h4>Learn by building</h4>
+                    <p>Testing concepts inside real apps, from responsive layouts and DOM logic to typed Next.js
+                      workflows.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="badge-bar badge-bar-left">
+                <a class="badge-btn badge-primary" href="#projects">Inspect Work <span
+                    aria-hidden="true">&rarr;</span></a>
+                <a class="badge-btn" href="https://github.com/kaustubhtripathi-1012" target="_blank"
+                  rel="noopener noreferrer">GitHub <span aria-hidden="true">&nearr;</span></a>
+                <a class="badge-btn badge-gold" href="https://www.linkedin.com/in/kt-kaustubh-tripathi/" target="_blank"
+                  rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&nearr;</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 / Selected Work — Dossier Cards / Index List View Switcher
+         ==================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-banner">
+          <img class="banner-icon" src="images/bc-clover-icon.svg" alt="" width="36" height="36">
+          <span class="banner-num">03</span>
+          <h2>SELECTED WORK</h2>
+          <span class="banner-jp" lang="ja" aria-hidden="true">任務</span>
+        </div>
+
+        <div class="work-toolbar">
+          <div class="editorial-headline compact">
+            <h3>Five systems, <span class="accent-gold">shipped live.</span></h3>
+            <p class="editorial-kicker">Switch between visual dossier cards and a compact engineering index.</p>
+          </div>
+          <div class="work-controls">
+            <div class="view-switcher" role="group" aria-label="Project layout view">
+              <button type="button" class="view-btn is-active" data-view="cards" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="3" width="8" height="8" rx="1" />
+                  <rect x="13" y="3" width="8" height="8" rx="1" />
+                  <rect x="3" y="13" width="8" height="8" rx="1" />
+                  <rect x="13" y="13" width="8" height="8" rx="1" />
+                </svg>
+                Dossier Cards
+              </button>
+              <button type="button" class="view-btn" data-view="index" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <line x1="8" y1="6" x2="21" y2="6" />
+                  <line x1="8" y1="12" x2="21" y2="12" />
+                  <line x1="8" y1="18" x2="21" y2="18" />
+                  <circle cx="4" cy="6" r="1" />
+                  <circle cx="4" cy="12" r="1" />
+                  <circle cx="4" cy="18" r="1" />
+                </svg>
+                Index List
+              </button>
+            </div>
+            <span class="mono-index">[ 05 / 05 Live Deployments ]</span>
+          </div>
+        </div>
+
+        <!-- Dossier Cards View -->
+        <div id="work-cards" class="dossier-list">
+          <article class="dossier-card">
+            <div class="dossier-content">
+              <div class="dossier-meta">
+                <span class="mono-index">Dossier 01 / Privacy Web App</span>
+                <span class="status-pill">S-Rank &middot; Live</span>
+              </div>
+              <h3>SecureVault</h3>
+              <p class="dossier-sub">Encrypted Messaging &amp; Image Exchange</p>
+              <p class="mission-desc">End-to-end encrypted messaging and image exchange powered by browser
+                <code>SubtleCrypto</code> with zero-knowledge routing.
+              </p>
+              <ul class="tag-row" aria-label="Technologies used in SecureVault">
+                <li>JavaScript</li>
+                <li>Web Crypto</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="mission-links">
+                <a class="text-link" href="https://secure-message-and-image.vercel.app/" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link text-link-muted"
+                  href="https://github.com/kaustubhtripathi-1012/secure_message-and-image" target="_blank"
+                  rel="noopener noreferrer">GitHub Source</a>
+              </div>
+            </div>
+            <div class="dossier-media">
+              <div class="dossier-media-bar">
+                <span class="mono-meta">Preview // secure-message-and-image</span>
+                <span class="mono-index">01</span>
+              </div>
+              <div class="mission-media">
+                <img src="images/project-securevault.jpg"
+                  alt="Interface preview of SecureVault showing an encrypted messaging and image exchange dashboard with padlock icons and status badges"
+                  width="960" height="540" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier-card">
+            <div class="dossier-content">
+              <div class="dossier-meta">
+                <span class="mono-index">Dossier 02 / Interactive Learning</span>
+                <span class="status-pill">A-Rank &middot; Live</span>
+              </div>
+              <h3>Coding through Games</h3>
+              <p class="dossier-sub">Gamified Coding Platform for Kids</p>
+              <p class="mission-desc">Gamified coding platform for kids featuring 5 Worlds, 25 progressive levels,
+                earned certificates, and a live leaderboard.</p>
+              <ul class="tag-row" aria-label="Technologies used in Coding through Games">
+                <li>JavaScript</li>
+                <li>HTML5 / CSS3</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="mission-links">
+                <a class="text-link" href="https://coding-through-games-and-activities.vercel.app" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link text-link-muted"
+                  href="https://github.com/kaustubhtripathi-1012/Coding-through-Games-and-Activities" target="_blank"
+                  rel="noopener noreferrer">GitHub Source</a>
+              </div>
+            </div>
+            <div class="dossier-media">
+              <div class="dossier-media-bar">
+                <span class="mono-meta">Preview // 5 Worlds &middot; 25 Levels</span>
+                <span class="mono-index">02</span>
+              </div>
+              <div class="mission-media">
+                <img src="images/project-coding-games.jpg"
+                  alt="Interface preview of Coding through Games and Activities showing a 5-world level progression map, code puzzle cards, and a leaderboard"
+                  width="960" height="540" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier-card">
+            <div class="dossier-content">
+              <div class="dossier-meta">
+                <span class="mono-index">Dossier 03 / Automation App</span>
+                <span class="status-pill">A-Rank &middot; Live</span>
+              </div>
+              <h3>Google Response Build</h3>
+              <p class="dossier-sub">Google Forms Parser &amp; Bulk Submission Tracker</p>
+              <p class="mission-desc">Next.js &amp; TypeScript web app that parses public Google Forms with Cheerio and
+                tracks bulk submissions with live progress.</p>
+              <ul class="tag-row" aria-label="Technologies used in Google Response Build">
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>Cheerio</li>
+              </ul>
+              <div class="mission-links">
+                <a class="text-link" href="https://google-response-build.vercel.app" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link text-link-muted"
+                  href="https://github.com/kaustubhtripathi-1012/google-response-build" target="_blank"
+                  rel="noopener noreferrer">GitHub Source</a>
+              </div>
+            </div>
+            <div class="dossier-media">
+              <div class="dossier-media-bar">
+                <span class="mono-meta">Preview // google-response-build</span>
+                <span class="mono-index">03</span>
+              </div>
+              <div class="mission-media">
+                <img src="images/project-google-forms.jpg"
+                  alt="Dark obsidian and crimson preview of Google Response Build showing form question cards, toggle switches, and a gold progress bar"
+                  width="960" height="540" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier-card">
+            <div class="dossier-content">
+              <div class="dossier-meta">
+                <span class="mono-index">Dossier 04 / Encryption Suite</span>
+                <span class="status-pill">A-Rank &middot; Live</span>
+              </div>
+              <h3>Secure Shield</h3>
+              <p class="dossier-sub">AES-256-GCM Encryption &amp; Android Build</p>
+              <p class="mission-desc">Authenticated message encryption &amp; decryption suite using AES-256-GCM,
+                PBKDF2-HMAC-SHA256, and cross-platform web &amp; Android APK builds.</p>
+              <ul class="tag-row" aria-label="Technologies used in Secure Shield">
+                <li>HTML5</li>
+                <li>AES-256-GCM</li>
+                <li>GitHub Pages</li>
+              </ul>
+              <div class="mission-links">
+                <a class="text-link" href="https://kaustubhtripathi-1012.github.io/secure-encrypt-decrypt/"
+                  target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link text-link-muted"
+                  href="https://github.com/kaustubhtripathi-1012/secure-encrypt-decrypt" target="_blank"
+                  rel="noopener noreferrer">GitHub Source</a>
+              </div>
+            </div>
+            <div class="dossier-media">
+              <div class="dossier-media-bar">
+                <span class="mono-meta">Preview // secure-encrypt-decrypt</span>
+                <span class="mono-index">04</span>
+              </div>
+              <div class="mission-media">
+                <img src="images/project-secure-shield.jpg"
+                  alt="Dark obsidian and crimson preview of Secure Shield showing side-by-side plaintext and encrypted message panels with a padlock icon and gold key bar"
+                  width="960" height="540" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier-card">
+            <div class="dossier-content">
+              <div class="dossier-meta">
+                <span class="mono-index">Dossier 05 / Verified Vault</span>
+                <span class="status-pill">A-Rank &middot; Live</span>
+              </div>
+              <h3>CipherVault</h3>
+              <p class="dossier-sub">Relational Message Vault &amp; Integrity Export</p>
+              <p class="mission-desc">Relational message encryption vault combining AES-GCM encryption with integrity
+                verification and structured data export on GitHub Pages.</p>
+              <ul class="tag-row" aria-label="Technologies used in CipherVault">
+                <li>HTML5</li>
+                <li>Verification</li>
+                <li>Data Export</li>
+              </ul>
+              <div class="mission-links">
+                <a class="text-link" href="https://kaustubhtripathi-1012.github.io/secure-platfrom/" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link text-link-muted" href="https://github.com/kaustubhtripathi-1012/secure-platfrom"
+                  target="_blank" rel="noopener noreferrer">GitHub Source</a>
+              </div>
+            </div>
+            <div class="dossier-media">
+              <div class="dossier-media-bar">
+                <span class="mono-meta">Preview // secure-platfrom</span>
+                <span class="mono-index">05</span>
+              </div>
+              <div class="mission-media">
+                <img src="images/project-ciphervault.jpg"
+                  alt="Dark obsidian and gold preview of CipherVault showing a verified shield emblem, encrypted message rows, and a data export button"
+                  width="960" height="540" decoding="async">
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Index List View -->
+        <div id="work-index" class="work-index grimoire-panel" hidden>
+          <div class="index-row index-head" aria-hidden="true">
+            <span>#</span>
+            <span>System</span>
+            <span>Category</span>
+            <span>Stack</span>
+            <span>Links</span>
+          </div>
+          <div class="index-row">
+            <span class="mono-index">01</span>
+            <strong>SecureVault</strong>
+            <span class="index-muted">Privacy Web App</span>
+            <span class="index-muted">JavaScript &middot; Web Crypto &middot; Vercel</span>
+            <span class="index-links">
+              <a href="https://secure-message-and-image.vercel.app/" target="_blank" rel="noopener noreferrer">Live
+                &nearr;</a>
+              <a href="https://github.com/kaustubhtripathi-1012/secure_message-and-image" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </span>
+          </div>
+          <div class="index-row">
+            <span class="mono-index">02</span>
+            <strong>Coding through Games</strong>
+            <span class="index-muted">Interactive Learning</span>
+            <span class="index-muted">JavaScript &middot; HTML5/CSS3 &middot; Vercel</span>
+            <span class="index-links">
+              <a href="https://coding-through-games-and-activities.vercel.app" target="_blank"
+                rel="noopener noreferrer">Live &nearr;</a>
+              <a href="https://github.com/kaustubhtripathi-1012/Coding-through-Games-and-Activities" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </span>
+          </div>
+          <div class="index-row">
+            <span class="mono-index">03</span>
+            <strong>Google Response Build</strong>
+            <span class="index-muted">Automation App</span>
+            <span class="index-muted">Next.js &middot; TypeScript &middot; Cheerio</span>
+            <span class="index-links">
+              <a href="https://google-response-build.vercel.app" target="_blank" rel="noopener noreferrer">Live
+                &nearr;</a>
+              <a href="https://github.com/kaustubhtripathi-1012/google-response-build" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </span>
+          </div>
+          <div class="index-row">
+            <span class="mono-index">04</span>
+            <strong>Secure Shield</strong>
+            <span class="index-muted">Encryption Suite</span>
+            <span class="index-muted">HTML5 &middot; AES-256-GCM &middot; Pages</span>
+            <span class="index-links">
+              <a href="https://kaustubhtripathi-1012.github.io/secure-encrypt-decrypt/" target="_blank"
+                rel="noopener noreferrer">Live &nearr;</a>
+              <a href="https://github.com/kaustubhtripathi-1012/secure-encrypt-decrypt" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </span>
+          </div>
+          <div class="index-row">
+            <span class="mono-index">05</span>
+            <strong>CipherVault</strong>
+            <span class="index-muted">Verified Vault</span>
+            <span class="index-muted">HTML5 &middot; Verification &middot; Export</span>
+            <span class="index-links">
+              <a href="https://kaustubhtripathi-1012.github.io/secure-platfrom/" target="_blank"
+                rel="noopener noreferrer">Live &nearr;</a>
+              <a href="https://github.com/kaustubhtripathi-1012/secure-platfrom" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 / Record & Journey — Interactive Tracks, Timeline & Language Bars
+         ==================================================================== -->
+    <section id="record" class="section">
+      <div class="container">
+        <div class="section-banner">
+          <img class="banner-icon" src="images/bc-clover-icon.svg" alt="" width="36" height="36">
+          <span class="banner-num">04</span>
+          <h2>RECORD // JOURNEY</h2>
+          <span class="banner-jp" lang="ja" aria-hidden="true">記録</span>
+        </div>
+
+        <div class="grimoire-panel record-overview">
+          <div class="record-grid">
+            <div class="record-meta">
+              <p class="mono-index">Academic &amp; Build Record &middot; 2024 &ndash; 2027</p>
+              <h3>Showcase Language Grimoire</h3>
+              <p>Primary language distribution across the <strong>5 live deployed web repositories</strong> in this
+                portfolio &mdash; focused on browser encryption, verified vaults, automation, and interactive learning.
+              </p>
+              <a class="badge-btn badge-primary record-cta" href="https://github.com/kaustubhtripathi-1012"
+                target="_blank" rel="noopener noreferrer">Inspect Live GitHub Profile <span
+                  aria-hidden="true">&nearr;</span></a>
+            </div>
+            <ul class="lang-bars" aria-label="Featured repository count by primary language">
+              <li>
+                <div class="lang-row"><span>HTML / CSS</span><span>3 repos (60%)</span></div>
+                <div class="lang-track"><span class="lang-fill fill-crimson" style="width: 100%"></span></div>
+              </li>
+              <li>
+                <div class="lang-row"><span>JavaScript</span><span>2 repos (40%)</span></div>
+                <div class="lang-track"><span class="lang-fill fill-gold" style="width: 67%"></span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Interactive Build Tracks (tabs inspired by reference experience section) -->
+        <div class="tracks-panel grimoire-panel">
+          <div class="panel-head-row">
+            <span class="mono-meta">Shipped Systems // Click tabs to inspect</span>
+            <span class="mono-index" id="track-counter">[ 01 / 05 ]</span>
+          </div>
+
+          <div class="track-layout">
+            <div class="track-tabs" role="tablist" aria-label="Project build tracks">
+              <button type="button" class="track-tab is-active" role="tab" aria-selected="true" data-track="0"><span
+                  class="mono-index">[ 01 ]</span> SecureVault</button>
+              <button type="button" class="track-tab" role="tab" aria-selected="false" data-track="1"><span
+                  class="mono-index">[ 02 ]</span> Coding through Games</button>
+              <button type="button" class="track-tab" role="tab" aria-selected="false" data-track="2"><span
+                  class="mono-index">[ 03 ]</span> Google Response Build</button>
+              <button type="button" class="track-tab" role="tab" aria-selected="false" data-track="3"><span
+                  class="mono-index">[ 04 ]</span> Secure Shield</button>
+              <button type="button" class="track-tab" role="tab" aria-selected="false" data-track="4"><span
+                  class="mono-index">[ 05 ]</span> CipherVault</button>
+            </div>
+
+            <div class="track-detail" role="tabpanel" id="track-detail">
+              <p class="mono-index" id="td-rank">Active Track &middot; S-Rank &middot; Privacy Web App</p>
+              <h3 id="td-title">SecureVault</h3>
+              <p id="td-desc">End-to-end encrypted messaging and image exchange powered by browser SubtleCrypto with
+                zero-knowledge routing.</p>
+              <ul class="tag-row" id="td-tags">
+                <li>JavaScript</li>
+                <li>Web Crypto</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="mission-links">
+                <a class="text-link" id="td-live" href="https://secure-message-and-image.vercel.app/" target="_blank"
+                  rel="noopener noreferrer">Open Live Demo <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link text-link-muted" id="td-src"
+                  href="https://github.com/kaustubhtripathi-1012/secure_message-and-image" target="_blank"
+                  rel="noopener noreferrer">View Source</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04 Focus Phases Timeline -->
+        <div class="grimoire-panel timeline-panel">
+          <div class="panel-head-row">
+            <span class="mono-meta">Academic Progression // B.Sc. Computer Science</span>
+            <span class="mono-index">04 Focus Phases</span>
+          </div>
+          <ol class="timeline-grid">
+            <li class="timeline-step">
+              <span class="mono-index">[ 01 ] &middot; Foundations</span>
+              <h4>Core Web &amp; CS</h4>
+              <p>Semantic HTML5, responsive CSS3, programming fundamentals, and Git version control.</p>
+            </li>
+            <li class="timeline-step">
+              <span class="mono-index">[ 02 ] &middot; Interactivity</span>
+              <h4>JavaScript &amp; Games</h4>
+              <p>Built gamified learning experiences with level progression, DOM state, and leaderboards.</p>
+            </li>
+            <li class="timeline-step">
+              <span class="mono-index">[ 03 ] &middot; Sem V Complete</span>
+              <h4>Cryptography &amp; Next.js</h4>
+              <p>Shipped AES-256-GCM encryption suites, verified vaults, and Cheerio-based Next.js tooling.</p>
+            </li>
+            <li class="timeline-step is-current">
+              <span class="mono-index">[ 04 ] &middot; Sem VI &middot; 2027</span>
+              <h4>Full-Stack &amp; Graduation</h4>
+              <p>Currently studying Sem VI at Shankar Narayan College and open to web development internships.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05 / Technical Arsenal — Filter Pills & Live Search
+         ==================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-banner">
+          <img class="banner-icon" src="images/bc-clover-icon.svg" alt="" width="36" height="36">
+          <span class="banner-num">05</span>
+          <h2>TECHNICAL ARSENAL</h2>
+          <span class="banner-jp" lang="ja" aria-hidden="true">魔導</span>
+        </div>
+
+        <div class="editorial-headline compact">
+          <h3>Capabilities, <span class="accent-gold">scoped with honesty.</span></h3>
+          <p class="editorial-kicker">No fake percentage bars &mdash; just tools connected to real deployed
+            repositories.</p>
+        </div>
+
+        <div class="arsenal-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter skills by category">
+            <button type="button" class="filter-pill is-active" data-filter="all">All <span>05</span></button>
+            <button type="button" class="filter-pill" data-filter="frontend">Frontend <span>02</span></button>
+            <button type="button" class="filter-pill" data-filter="fullstack">Full-Stack <span>01</span></button>
+            <button type="button" class="filter-pill" data-filter="security">Security <span>01</span></button>
+            <button type="button" class="filter-pill" data-filter="tooling">Tooling <span>01</span></button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Search technical arsenal</span>
+            <input type="search" id="skill-search" placeholder="Search skills (e.g. AES, Next.js)..."
+              autocomplete="off">
+          </label>
+        </div>
+
+        <ul class="skills-grid" id="skills-grid">
+          <li class="skill-card" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg></div>
+            <h3>HTML5 &amp; CSS3</h3>
+            <p>Semantic structure, responsive Flexbox &amp; Grid layouts, custom properties, and accessible design.</p>
+            <span class="skill-tag">Frontend</span>
+          </li>
+          <li class="skill-card" data-category="frontend">
+            <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg></div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>Interactive web apps, gamified level logic, DOM handling, and Web Crypto (<code>SubtleCrypto</code>).</p>
+            <span class="skill-tag">Frontend</span>
+          </li>
+          <li class="skill-card" data-category="fullstack">
+            <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              </svg></div>
+            <h3>Next.js &amp; TypeScript</h3>
+            <p>Typed full-stack web apps, HTML parsing with Cheerio, and live progress-tracked workflows.</p>
+            <span class="skill-tag">Full-Stack</span>
+          </li>
+          <li class="skill-card" data-category="security">
+            <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="11" width="16" height="10" rx="2" />
+                <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+              </svg></div>
+            <h3>Web Cryptography</h3>
+            <p>AES-256-GCM encryption, PBKDF2 key derivation, zero-knowledge routing, and verified export flows.</p>
+            <span class="skill-tag">Security</span>
+          </li>
+          <li class="skill-card" data-category="tooling">
+            <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="2.5" />
+                <circle cx="6" cy="18" r="2.5" />
+                <circle cx="18" cy="12" r="2.5" />
+                <line x1="6" y1="8.5" x2="6" y2="15.5" />
+                <path d="M8.5 6H12a3 3 0 0 1 3 3v.5" />
+              </svg></div>
+            <h3>Git &amp; Deployment</h3>
+            <p>Version control, clean commits, and shipping live projects on GitHub Pages and Vercel.</p>
+            <span class="skill-tag">Tooling</span>
+          </li>
+        </ul>
+        <p class="arsenal-empty" id="arsenal-empty" hidden>No matching skills found. Try clearing the search or choosing
+          another category.</p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06 / Beyond Engineering
+         ==================================================================== -->
+    <section id="beyond" class="section">
+      <div class="container">
+        <div class="section-banner">
+          <img class="banner-icon" src="images/bc-clover-icon.svg" alt="" width="36" height="36">
+          <span class="banner-num">06</span>
+          <h2>BEYOND CODE</h2>
+          <span class="banner-jp" lang="ja" aria-hidden="true">探求</span>
+        </div>
+
+        <div class="editorial-headline compact">
+          <h3>Beyond building <span class="accent-gold">applications.</span></h3>
+          <p class="editorial-kicker">steady learning beats loud claims</p>
+        </div>
+
+        <div class="beyond-grid">
+          <article class="grimoire-panel beyond-card">
+            <span class="mono-index">[ 01 ] &middot; Open Source</span>
+            <h3>Building in public</h3>
+            <p>Keeping all showcased repositories public on GitHub with live deployments so anyone can inspect the code,
+              test the apps, and share honest feedback.</p>
+          </article>
+          <article class="grimoire-panel beyond-card">
+            <span class="mono-index">[ 02 ] &middot; Research &amp; Study</span>
+            <h3>Strengthening fundamentals</h3>
+            <p>Deepening practical understanding of browser security APIs, Next.js &amp; TypeScript architecture, and
+              accessible responsive interfaces alongside Sem VI coursework.</p>
+          </article>
+          <article class="grimoire-panel beyond-card">
+            <span class="mono-index">[ 03 ] &middot; Mindset</span>
+            <h3>Habits behind every build</h3>
+            <p>Start with real problems, avoid unnecessary complexity, keep data flows predictable, and treat every
+              finished build as a stepping stone to the next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         07 / Connect — Split Opportunities + Direct Channels
+         ==================================================================== -->
+    <section id="contact" class="section section-contact">
+      <div class="container">
+        <div class="section-banner">
+          <img class="banner-icon" src="images/bc-clover-icon.svg" alt="" width="36" height="36">
+          <span class="banner-num">07</span>
+          <h2>CONNECT</h2>
+          <span class="banner-jp" lang="ja" aria-hidden="true">連絡</span>
+        </div>
+
+        <div class="contact-split">
+          <div class="contact-left">
+            <h3 class="contact-heading">Let&rsquo;s build something <span class="accent-gold">useful.</span></h3>
+            <p class="contact-lead">Open to full-stack web development internships, collaborations, and feedback on my
+              builds. Reach out directly through email, LinkedIn, or GitHub.</p>
+
+            <div class="opportunity-list">
+              <div class="opportunity-item">
+                <span class="mono-index">[ 01 ]</span>
+                <div>
+                  <h4>Full-Stack Web Internships</h4>
+                  <p>HTML/CSS, JavaScript, Next.js, TypeScript, and clean deployment workflows.</p>
+                </div>
+              </div>
+              <div class="opportunity-item">
+                <span class="mono-index">[ 02 ]</span>
+                <div>
+                  <h4>Web &amp; Security Builds</h4>
+                  <p>Client-side cryptography, privacy-first tools, and browser-native apps.</p>
+                </div>
+              </div>
+              <div class="opportunity-item">
+                <span class="mono-index">[ 03 ]</span>
+                <div>
+                  <h4>Collaborations &amp; Feedback</h4>
+                  <p>Interactive learning apps, open-source ideas, and thoughtful code reviews.</p>
+                </div>
+              </div>
+            </div>
+            <p class="mono-meta contact-location">Mumbai, India</p>
+          </div>
+
+          <div class="grimoire-panel contact-channels">
+            <div class="panel-head-row">
+              <span class="mono-meta">Direct Channels</span>
+              <span class="mono-index">03 Links</span>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-info">
+                <span class="mono-index">[ 01 ] Email &middot; Primary</span>
+                <p class="channel-value">kaustubhtripathi1012@gmail.com</p>
+                <p class="channel-hint">Best for internships, collaborations, and feedback.</p>
+              </div>
+              <div class="channel-actions">
+                <button class="badge-btn badge-primary" type="button" id="mail-toggle" aria-expanded="false"
+                  aria-controls="contact-form">Write Message</button>
+                <button class="badge-btn" type="button" id="cf-copy-top">Copy Email</button>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form" aria-label="Send an email message" hidden>
+              <div class="form-row">
+                <input type="text" id="cf-name" name="name" placeholder="Your name" aria-label="Your name" required>
+                <input type="email" id="cf-email" name="email" placeholder="Your email" aria-label="Your email"
+                  required>
+              </div>
+              <textarea id="cf-msg" name="message" rows="3" placeholder="Write your message..."
+                aria-label="Your message" required></textarea>
+              <div class="badge-bar badge-bar-left">
+                <button class="badge-btn badge-primary" type="submit">Send via Mail App</button>
+                <button class="badge-btn badge-gold" type="button" id="cf-gmail">Open in Gmail</button>
+                <button class="badge-btn" type="button" id="cf-copy">Copy Email</button>
+              </div>
+            </form>
+
+            <a class="channel-card channel-link" href="https://www.linkedin.com/in/kt-kaustubh-tripathi/"
+              target="_blank" rel="noopener noreferrer">
+              <div class="channel-info">
+                <span class="mono-index">[ 02 ] LinkedIn</span>
+                <p class="channel-value">Connect on LinkedIn</p>
+                <p class="channel-hint">linkedin.com/in/kt-kaustubh-tripathi</p>
+              </div>
+              <span class="channel-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a class="channel-card channel-link" href="https://github.com/kaustubhtripathi-1012" target="_blank"
+              rel="noopener noreferrer">
+              <div class="channel-info">
+                <span class="mono-index">[ 03 ] GitHub</span>
+                <p class="channel-value">Connect on GitHub</p>
+                <p class="channel-hint">github.com/kaustubhtripathi-1012</p>
+              </div>
+              <span class="channel-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       3-Column Editorial Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand" href="#top">
+            <span class="brand-monogram" aria-hidden="true">
+              <img class="brand-clover" src="images/bc-clover-icon.svg" alt="" width="24" height="24">
+            </span>
+            <span class="brand-name">KAUSTUBH TRIPATHI <span class="brand-dot">.</span></span>
+          </a>
+          <p class="footer-bio">B.Sc. Computer Science student based in Mumbai, India. Building full-stack web apps,
+            browser cryptography tools, and interactive learning experiences.</p>
+          <div class="theme-toggle" role="group" aria-label="Footer color theme">
+            <button type="button" class="theme-btn" data-set-theme="light" aria-label="Light theme"
+              aria-pressed="false">Light</button>
+            <button type="button" class="theme-btn" data-set-theme="dark" aria-label="Dark theme"
+              aria-pressed="true">Dark</button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <p class="mono-meta footer-col-title">Index (01&ndash;07)</p>
+          <ul class="footer-links">
+            <li><a href="#hero"><span class="mono-index">01</span> Index</a></li>
+            <li><a href="#about"><span class="mono-index">02</span> About</a></li>
+            <li><a href="#projects"><span class="mono-index">03</span> Work</a></li>
+            <li><a href="#record"><span class="mono-index">04</span> Record</a></li>
+            <li><a href="#skills"><span class="mono-index">05</span> Arsenal</a></li>
+            <li><a href="#beyond"><span class="mono-index">06</span> Beyond</a></li>
+            <li><a href="#contact"><span class="mono-index">07</span> Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="mono-meta footer-col-title">Direct Channels</p>
+          <ul class="footer-links">
+            <li><a href="mailto:kaustubhtripathi1012@gmail.com">Email &nearr;</a></li>
+            <li><a href="https://www.linkedin.com/in/kt-kaustubh-tripathi/" target="_blank"
+                rel="noopener noreferrer">LinkedIn &nearr;</a></li>
+            <li><a href="https://github.com/kaustubhtripathi-1012" target="_blank" rel="noopener noreferrer">GitHub
+                &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-inner">
+        <p><span class="footer-clover" aria-hidden="true">&#10022;</span>&copy; 2026 Kaustubh Tripathi &middot; Black
+          Clover Inspired Grimoire Portfolio</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const btn = document.querySelector(".menu-toggle"), nav = document.getElementById("primary-nav");
+    const setOpen = (o) => { btn?.setAttribute("aria-expanded", String(o)); nav?.classList.toggle("is-open", o); };
+    btn?.addEventListener("click", () => setOpen(btn.getAttribute("aria-expanded") !== "true"));
+    nav?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setOpen(false)));
+
+    // Manual Light / Dark theme toggle (preserving system default if unset)
+    const themeBtns = document.querySelectorAll("[data-set-theme]");
+    const applyTheme = (t, persist = false) => {
+      document.documentElement.dataset.theme = t;
+      themeBtns.forEach((b) => {
+        const active = b.dataset.setTheme === t;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
+      if (persist) { try { localStorage.setItem("kt-theme", t); } catch { } }
+    };
+    applyTheme(document.documentElement.dataset.theme || "dark");
+    themeBtns.forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme, true)));
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", (e) => {
+      try { if (!localStorage.getItem("kt-theme")) applyTheme(e.matches ? "dark" : "light"); } catch { }
+    });
+
+    // Work view switcher (Dossier Cards vs Index List)
+    const viewBtns = document.querySelectorAll("[data-view]");
+    const cardsView = document.getElementById("work-cards");
+    const indexView = document.getElementById("work-index");
+    viewBtns.forEach((b) => b.addEventListener("click", () => {
+      const mode = b.dataset.view;
+      viewBtns.forEach((x) => {
+        const active = x === b;
+        x.classList.toggle("is-active", active);
+        x.setAttribute("aria-pressed", String(active));
+      });
+      if (cardsView) cardsView.hidden = mode !== "cards";
+      if (indexView) indexView.hidden = mode !== "index";
+    }));
+
+    // Interactive Record Tracks
+    const TRACKS = [
+      {
+        rank: "Active Track · S-Rank · Privacy Web App",
+        title: "SecureVault",
+        desc: "End-to-end encrypted messaging and image exchange powered by browser SubtleCrypto with zero-knowledge routing.",
+        tags: ["JavaScript", "Web Crypto", "Vercel"],
+        live: "https://secure-message-and-image.vercel.app/",
+        src: "https://github.com/kaustubhtripathi-1012/secure_message-and-image"
+      },
+      {
+        rank: "Active Track · A-Rank · Interactive Learning",
+        title: "Coding through Games",
+        desc: "Gamified coding platform for kids featuring 5 Worlds, 25 progressive levels, earned certificates, and a live leaderboard.",
+        tags: ["JavaScript", "HTML5 / CSS3", "Vercel"],
+        live: "https://coding-through-games-and-activities.vercel.app",
+        src: "https://github.com/kaustubhtripathi-1012/Coding-through-Games-and-Activities"
+      },
+      {
+        rank: "Active Track · A-Rank · Automation App",
+        title: "Google Response Build",
+        desc: "Next.js & TypeScript web app that parses public Google Forms with Cheerio and tracks bulk submissions with live progress.",
+        tags: ["Next.js", "TypeScript", "Cheerio"],
+        live: "https://google-response-build.vercel.app",
+        src: "https://github.com/kaustubhtripathi-1012/google-response-build"
+      },
+      {
+        rank: "Active Track · A-Rank · Encryption Suite",
+        title: "Secure Shield",
+        desc: "Authenticated message encryption & decryption suite using AES-256-GCM, PBKDF2-HMAC-SHA256, and cross-platform web & Android APK builds.",
+        tags: ["HTML5", "AES-256-GCM", "GitHub Pages"],
+        live: "https://kaustubhtripathi-1012.github.io/secure-encrypt-decrypt/",
+        src: "https://github.com/kaustubhtripathi-1012/secure-encrypt-decrypt"
+      },
+      {
+        rank: "Active Track · A-Rank · Verified Vault",
+        title: "CipherVault",
+        desc: "Relational message encryption vault combining AES-GCM encryption with integrity verification and structured data export on GitHub Pages.",
+        tags: ["HTML5", "Verification", "Data Export"],
+        live: "https://kaustubhtripathi-1012.github.io/secure-platfrom/",
+        src: "https://github.com/kaustubhtripathi-1012/secure-platfrom"
+      }
+    ];
+    const trackTabs = document.querySelectorAll(".track-tab");
+    const tdCounter = document.getElementById("track-counter");
+    const tdRank = document.getElementById("td-rank");
+    const tdTitle = document.getElementById("td-title");
+    const tdDesc = document.getElementById("td-desc");
+    const tdTags = document.getElementById("td-tags");
+    const tdLive = document.getElementById("td-live");
+    const tdSrc = document.getElementById("td-src");
+    trackTabs.forEach((tab) => tab.addEventListener("click", () => {
+      const idx = Number(tab.dataset.track);
+      const t = TRACKS[idx];
+      if (!t) return;
+      trackTabs.forEach((x) => {
+        const active = x === tab;
+        x.classList.toggle("is-active", active);
+        x.setAttribute("aria-selected", String(active));
+      });
+      if (tdCounter) tdCounter.textContent = `[ 0${idx + 1} / 05 ]`;
+      if (tdRank) tdRank.textContent = t.rank;
+      if (tdTitle) tdTitle.textContent = t.title;
+      if (tdDesc) tdDesc.textContent = t.desc;
+      if (tdTags) tdTags.innerHTML = t.tags.map((g) => `<li>${g}</li>`).join("");
+      if (tdLive) tdLive.href = t.live;
+      if (tdSrc) tdSrc.href = t.src;
+    }));
+
+    // Arsenal category filter + live search
+    const filterPills = document.querySelectorAll(".filter-pill");
+    const skillSearch = document.getElementById("skill-search");
+    const skillCards = document.querySelectorAll("#skills-grid .skill-card");
+    const emptyMsg = document.getElementById("arsenal-empty");
+    let activeFilter = "all";
+    const applySkillFilter = () => {
+      const q = (skillSearch?.value || "").trim().toLowerCase();
+      let shown = 0;
+      skillCards.forEach((card) => {
+        const cat = card.dataset.category;
+        const text = card.textContent.toLowerCase();
+        const match = (activeFilter === "all" || cat === activeFilter) && (!q || text.includes(q));
+        card.hidden = !match;
+        if (match) shown++;
+      });
+      if (emptyMsg) emptyMsg.hidden = shown > 0;
+    };
+    filterPills.forEach((p) => p.addEventListener("click", () => {
+      activeFilter = p.dataset.filter;
+      filterPills.forEach((x) => x.classList.toggle("is-active", x === p));
+      applySkillFilter();
+    }));
+    skillSearch?.addEventListener("input", applySkillFilter);
+
+    // Mail form & clipboard copy
+    const TO = "kaustubhtripathi1012@gmail.com", form = document.getElementById("contact-form"), mailBtn = document.getElementById("mail-toggle");
+    const setMailOpen = (o) => {
+      if (!form || !mailBtn) return;
+      form.hidden = !o;
+      mailBtn.setAttribute("aria-expanded", String(o));
+      mailBtn.classList.toggle("is-active", o);
+      if (o) document.getElementById("cf-name")?.focus();
+    };
+    mailBtn?.addEventListener("click", () => setMailOpen(form.hidden));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") { setOpen(false); setMailOpen(false); } });
+    const buildMail = () => {
+      const n = document.getElementById("cf-name").value.trim(), e = document.getElementById("cf-email").value.trim(), m = document.getElementById("cf-msg").value.trim();
+      return { s: encodeURIComponent(n ? `Portfolio Inquiry from ${n}` : "Portfolio Inquiry"), b: encodeURIComponent(m ? `${m}\n\n— ${n} (${e})` : "") };
+    };
+    form?.addEventListener("submit", (ev) => { ev.preventDefault(); const { s, b } = buildMail(); location.href = `mailto:${TO}?subject=${s}&body=${b}`; });
+    document.getElementById("cf-gmail")?.addEventListener("click", () => { const { s, b } = buildMail(); window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${TO}&su=${s}&body=${b}`, "_blank", "noopener,noreferrer"); });
+    const wireCopy = (id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const orig = el.textContent;
+      el.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(TO); el.textContent = "Copied!"; } catch { el.textContent = TO; }
+        setTimeout(() => { el.textContent = orig; }, 2200);
+      });
+    };
+    wireCopy("cf-copy");
+    wireCopy("cf-copy-top");
+
+    // Scroll progress bar
+    const bar = document.getElementById("scroll-progress");
+    const onScroll = () => {
+      if (!bar) return;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // Scroll-triggered reveals
+    const targets = document.querySelectorAll(".section-banner, .grimoire-panel, .dossier-card, .skill-card");
+    targets.forEach((el, i) => {
+      el.classList.add("reveal");
+      if (el.matches(".dossier-card, .skill-card")) el.style.setProperty("--d", `${(i % 5) * 55}ms`);
+    });
+    if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+      }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
+      targets.forEach((el) => io.observe(el));
+    } else {
+      targets.forEach((el) => el.classList.add("is-visible"));
+    }
+  </script>
+</body>
+
+</html>

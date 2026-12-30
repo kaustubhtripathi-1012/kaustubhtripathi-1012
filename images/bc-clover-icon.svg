@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Five-leaf clover emblem">
+  <defs>
+    <radialGradient id="c-bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09070b" stop-opacity="0"/>
+    </radialGradient>
+    <path id="c-petal" d="M0 -4 C-8 -9 -15 -22 -6 -29 C-2 -32 0 -28 0 -26 C0 -28 2 -32 6 -29 C15 -22 8 -9 0 -4 Z"/>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#c-bg)"/>
+  <g transform="translate(32 32)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+      <use href="#c-petal" fill="#0d0911" stroke="#dc2626" stroke-width="1.8" transform="rotate(0)"/>
+      <use href="#c-petal" fill="#0d0911" stroke="#dc2626" stroke-width="1.8" transform="rotate(72)"/>
+      <use href="#c-petal" fill="#0d0911" stroke="#dc2626" stroke-width="1.8" transform="rotate(144)"/>
+      <use href="#c-petal" fill="#0d0911" stroke="#dc2626" stroke-width="1.8" transform="rotate(216)"/>
+      <use href="#c-petal" fill="#0d0911" stroke="#dc2626" stroke-width="1.8" transform="rotate(288)"/>
+    </g>
+    <circle r="5" fill="#d4a64a"/>
+    <circle r="2" fill="#09070b"/>
+  </g>
+</svg>

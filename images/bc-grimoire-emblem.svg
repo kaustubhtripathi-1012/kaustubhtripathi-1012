@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" role="img" aria-label="Animated Black Clover five-leaf grimoire emblem">
+  <defs>
+    <radialGradient id="bc-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#991b1b" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#09070b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bc-core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#221218"/>
+      <stop offset="100%" stop-color="#0a070c"/>
+    </radialGradient>
+    <linearGradient id="bc-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5c76b"/>
+      <stop offset="50%" stop-color="#d4a64a"/>
+      <stop offset="100%" stop-color="#8c621b"/>
+    </linearGradient>
+    <filter id="bc-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Single sharp Black Clover leaf petal -->
+    <path id="bc-leaf" d="M0 -8 C-18 -20 -36 -54 -14 -72 C-4 -80 0 -70 0 -64 C0 -70 4 -80 14 -72 C36 -54 18 -20 0 -8 Z"/>
+  </defs>
+
+  <!-- Outer Anti-Magic aura -->
+  <circle cx="180" cy="180" r="172" fill="url(#bc-aura)"/>
+
+  <!-- Rotating Grimoire rune ring -->
+  <g transform="translate(180 180)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      <circle r="144" fill="none" stroke="url(#bc-gold)" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.72"/>
+      <circle r="132" fill="none" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 10" opacity="0.65"/>
+      <!-- 12 compass diamond marks -->
+      <g fill="#d4a64a" opacity="0.85">
+        <polygon points="0,-150 4,-144 0,-138 -4,-144"/>
+        <polygon points="0,150 4,144 0,138 -4,144"/>
+        <polygon points="-150,0 -144,4 -138,0 -144,-4"/>
+        <polygon points="150,0 144,4 138,0 144,-4"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Counter-rotating crimson slash arc ring -->
+  <g transform="translate(180 180)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+      <circle r="114" fill="url(#bc-core)" stroke="#dc2626" stroke-width="2.2" filter="url(#bc-glow)" opacity="0.92"/>
+      <path d="M-114 0 A114 114 0 0 1 0 -114" fill="none" stroke="#f5c76b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M114 0 A114 114 0 0 1 0 114" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Center Five-Leaf Clover (Asta's Anti-Magic Grimoire mark) -->
+  <g transform="translate(180 182)">
+    <g filter="url(#bc-glow)">
+      <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" repeatCount="indefinite"/>
+      <use href="#bc-leaf" fill="#0d0911" stroke="#dc2626" stroke-width="2.4" transform="rotate(0)"/>
+      <use href="#bc-leaf" fill="#0d0911" stroke="#dc2626" stroke-width="2.4" transform="rotate(72)"/>
+      <use href="#bc-leaf" fill="#0d0911" stroke="#dc2626" stroke-width="2.4" transform="rotate(144)"/>
+      <use href="#bc-leaf" fill="#0d0911" stroke="#dc2626" stroke-width="2.4" transform="rotate(216)"/>
+      <use href="#bc-leaf" fill="#0d0911" stroke="#dc2626" stroke-width="2.4" transform="rotate(288)"/>
+      <!-- Inner gold clover glint -->
+      <circle r="13" fill="#09070b" stroke="url(#bc-gold)" stroke-width="2.5"/>
+      <circle r="5" fill="#ef4444"/>
+    </g>
+    <!-- Demon-Slayer sword hilt accent behind/below -->
+    <rect x="-4" y="62" width="8" height="32" rx="2" fill="#d4a64a" opacity="0.9"/>
+    <rect x="-14" y="58" width="28" height="5" rx="2" fill="#dc2626"/>
+  </g>
+
+  <!-- Subtle orbiting Anti-Magic sparks -->
+  <g transform="translate(180 180)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+      <circle cx="128" cy="0" r="3.5" fill="#f5c76b"/>
+      <circle cx="-128" cy="0" r="3" fill="#ef4444"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="180" to="-180" dur="14s" repeatCount="indefinite"/>
+      <circle cx="0" cy="-140" r="2.8" fill="#ef4444"/>
+      <circle cx="0" cy="140" r="2.4" fill="#f5c76b"/>
+    </g>
+  </g>
+</svg>
