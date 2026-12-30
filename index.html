@@ -29,18 +29,22 @@
 </head>
 
 <body id="top" class="is-loading">
-  <!-- Clean Full-Screen YouTube Clip Intro (1:49 - 1:55) -->
+  <!-- Clean Full-Screen YouTube Clip Intro (1:49 - 1:57) -->
   <div id="yt-intro" class="yt-intro" role="presentation">
     <iframe
       id="yt-intro-frame"
       class="yt-intro-frame"
-      src="https://www.youtube-nocookie.com/embed/BeuFlhSqqj8?start=109&amp;end=115&amp;autoplay=1&amp;mute=1&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;iv_load_policy=3&amp;disablekb=1"
+      src="https://www.youtube-nocookie.com/embed/BeuFlhSqqj8?start=109&amp;end=117&amp;autoplay=1&amp;mute=1&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;iv_load_policy=3&amp;disablekb=1&amp;enablejsapi=1"
       title="Intro clip"
       allow="autoplay; encrypted-media; picture-in-picture"
       referrerpolicy="strict-origin-when-cross-origin"
       tabindex="-1"></iframe>
+    <div class="yt-intro-vignette" aria-hidden="true"></div>
     <div class="yt-intro-progress" aria-hidden="true"><span id="yt-intro-bar"></span></div>
-    <button type="button" id="yt-intro-skip" class="yt-intro-skip" aria-label="Skip intro video">Skip Intro</button>
+    <div class="yt-intro-controls">
+      <button type="button" id="yt-intro-sound" class="yt-intro-skip" aria-label="Unmute intro video" aria-pressed="false">Unmute</button>
+      <button type="button" id="yt-intro-skip" class="yt-intro-skip" aria-label="Skip intro video">Skip Intro</button>
+    </div>
   </div>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1063,13 +1067,16 @@
   </footer>
 
   <script>
-    // Clean YouTube Clip Intro (1:49 - 1:55)
+    // Clean YouTube Clip Intro (1:49 - 1:57)
     (function () {
       const intro = document.getElementById("yt-intro");
+      const frame = document.getElementById("yt-intro-frame");
+      const soundBtn = document.getElementById("yt-intro-sound");
       const skip = document.getElementById("yt-intro-skip");
       const bar = document.getElementById("yt-intro-bar");
       const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       let done = false;
+      let muted = true;
       const finish = () => {
         if (done || !intro) return;
         done = true;
@@ -1082,10 +1089,20 @@
         intro?.remove();
         return;
       }
+      frame?.addEventListener("load", () => {
+        setTimeout(() => frame.classList.add("is-ready"), 250);
+      });
+      soundBtn?.addEventListener("click", () => {
+        muted = !muted;
+        const cmd = muted ? "mute" : "unMute";
+        frame?.contentWindow?.postMessage(JSON.stringify({ event: "command", func: cmd, args: "" }), "*");
+        soundBtn.textContent = muted ? "Unmute" : "Mute";
+        soundBtn.setAttribute("aria-pressed", String(!muted));
+      });
       skip?.addEventListener("click", finish);
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") finish(); });
       const start = performance.now();
-      const duration = 6800;
+      const duration = 8600;
       const step = (now) => {
         if (done) return;
         const p = Math.min(1, (now - start) / duration);

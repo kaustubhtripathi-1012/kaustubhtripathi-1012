@@ -2248,9 +2248,23 @@ body.is-loading {
   height: 56.25vw;
   min-height: 100vh;
   min-width: 177.78vh;
-  transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%) scale(1.08);
   border: 0;
   pointer-events: none;
+  opacity: 0;
+  transition: opacity 650ms ease;
+}
+
+.yt-intro-frame.is-ready {
+  opacity: 1;
+}
+
+.yt-intro-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 50%, transparent 56%, rgba(8, 3, 10, 0.55) 84%, #050307 100%);
 }
 
 .yt-intro-progress {
@@ -2272,11 +2286,16 @@ body.is-loading {
   background: linear-gradient(90deg, var(--color-crimson), var(--color-gold-bright));
 }
 
-.yt-intro-skip {
+.yt-intro-controls {
   position: absolute;
   right: 1.25rem;
   bottom: 1.25rem;
   z-index: 3;
+  display: flex;
+  gap: 0.55rem;
+}
+
+.yt-intro-skip {
   padding: 0.48rem 1rem;
   background: rgba(11, 10, 13, 0.82);
   border: 1px solid rgba(201, 164, 92, 0.55);
