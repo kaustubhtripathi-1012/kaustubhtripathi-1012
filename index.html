@@ -24,8 +24,7 @@ document.documentElement.dataset.theme = "dark";
 </head>
 <body id="top" class="is-loading">
 <div id="grimoire-seq-loader" class="gseq-loader" role="presentation">
-<div class="gseq-frames" aria-hidden="true"> <img src="images/grimoire-seq-1.jpg" alt="" class="gseq-img s1" decoding="sync"> <img src="images/grimoire-seq-4.jpg" alt="" class="gseq-img s2" decoding="sync"> <img src="images/grimoire-seq-3.jpg" alt="" class="gseq-img s3" decoding="sync"> <img src="images/grimoire-seq-5.jpg" alt="" class="gseq-img s4" decoding="sync"> <img src="images/grimoire-seq-2.jpg" alt="" class="gseq-img s5" decoding="sync">
-</div> <canvas id="gseq-canvas" class="gseq-canvas" aria-hidden="true"></canvas>
+<div class="gseq-frames" aria-hidden="true"><img src="images/grimoire-bg.gif" alt="" class="gseq-img is-active" decoding="sync"></div> <canvas id="gseq-canvas" class="gseq-canvas" aria-hidden="true"></canvas>
 <div class="gseq-vignette" aria-hidden="true">
 </div>
 <div class="gseq-burst" aria-hidden="true">
@@ -501,14 +500,8 @@ ctx.stroke();
 ctx.restore();
 };
 const START = performance.now();
-const DURATION = 4900;
-const scenes = [
-[0, "scene-1", "五つ葉の魔導書 · Awakening"],
-[880, "scene-2", "五つ葉の魔導書 · Five-Leaf Seal"],
-[1700, "scene-3", "五つ葉の魔導書 · Anti-Magic Flames"],
-[2550, "scene-4", "五つ葉の魔導書 · Opening Grimoire"],
-[3300, "scene-5", "五つ葉の魔導書 · Devil Power Unleashed"]
-];
+const DURATION = 4600;
+const scenes = [[0,"scene-1","五つ葉の魔導書 · Awakening"],[1800,"scene-2","五つ葉の魔導書 · Anti-Magic Flames"],[3200,"scene-3","五つ葉の魔導書 · Devil Power Unleashed"]];
 let currentScene = "";
 const tick = (now) => {
 if (done) return;
