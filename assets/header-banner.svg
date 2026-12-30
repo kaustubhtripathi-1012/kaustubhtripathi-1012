@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="100%" role="img" aria-label="Kaustubh Tripathi — Full-Stack and Security Developer — Not giving up is my magic.">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="62%">
+      <stop offset="0%" stop-color="#1D1320"/>
+      <stop offset="55%" stop-color="#110E14"/>
+      <stop offset="100%" stop-color="#0B0A0D"/>
+    </radialGradient>
+    <radialGradient id="crimsonAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D7263D" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#D7263D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#D7263D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A45C" stop-opacity="0.1"/>
+      <stop offset="20%" stop-color="#C9A45C" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#EDE6DA" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#C9A45C" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C9A45C" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="inkSlash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7263D" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#D7263D" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#D7263D" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D7263D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="280" rx="10" fill="url(#bgGlow)"/>
+  <ellipse cx="480" cy="140" rx="340" ry="125" fill="url(#crimsonAura)"/>
+
+  <!-- Subtle arcane geometry behind title -->
+  <g stroke="#C9A45C" stroke-opacity="0.14" fill="none">
+    <circle cx="480" cy="140" r="108" stroke-width="1"/>
+    <circle cx="480" cy="140" r="96" stroke-width="0.6" stroke-dasharray="4 6"/>
+    <polygon points="480,36 572,140 480,244 388,140" stroke-width="0.7"/>
+  </g>
+
+  <!-- Outer & inner antique gold borders -->
+  <rect x="14" y="14" width="932" height="252" rx="6" fill="none" stroke="#C9A45C" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="22" y="22" width="916" height="236" rx="4" fill="none" stroke="#C9A45C" stroke-opacity="0.22" stroke-width="0.8"/>
+
+  <!-- Corner filigree diamonds -->
+  <g fill="#C9A45C">
+    <polygon points="14,14 24,14 14,24" opacity="0.8"/>
+    <polygon points="946,14 936,14 946,24" opacity="0.8"/>
+    <polygon points="14,266 24,266 14,256" opacity="0.8"/>
+    <polygon points="946,266 936,266 946,256" opacity="0.8"/>
+  </g>
+
+  <!-- Top original five-petal emblem -->
+  <g transform="translate(480, 58)">
+    <line x1="-110" y1="0" x2="-28" y2="0" stroke="url(#goldLine)" stroke-width="1"/>
+    <line x1="28" y1="0" x2="110" y2="0" stroke="url(#goldLine)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="18" fill="#16131A" stroke="#C9A45C" stroke-width="1"/>
+    <g fill="#D7263D" stroke="#C9A45C" stroke-width="0.6">
+      <path d="M0,-13 C4,-8 4,-3 0,0 C-4,-3 -4,-8 0,-13Z"/>
+      <path d="M0,-13 C4,-8 4,-3 0,0 C-4,-3 -4,-8 0,-13Z" transform="rotate(72)"/>
+      <path d="M0,-13 C4,-8 4,-3 0,0 C-4,-3 -4,-8 0,-13Z" transform="rotate(144)"/>
+      <path d="M0,-13 C4,-8 4,-3 0,0 C-4,-3 -4,-8 0,-13Z" transform="rotate(216)"/>
+      <path d="M0,-13 C4,-8 4,-3 0,0 C-4,-3 -4,-8 0,-13Z" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="2.2" fill="#EDE6DA"/>
+  </g>
+
+  <!-- Ink slash accents -->
+  <path d="M180 148 Q480 132 780 146 L760 150 Q480 139 200 152 Z" fill="url(#inkSlash)" opacity="0.85"/>
+  <path d="M90 220 L195 198 L190 202 L92 223 Z" fill="#D7263D" opacity="0.45"/>
+  <path d="M870 60 L765 82 L770 78 L868 57 Z" fill="#D7263D" opacity="0.45"/>
+
+  <!-- Name (serif heading) -->
+  <text x="480" y="128" text-anchor="middle" fill="#EDE6DA"
+    font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="5">
+    KAUSTUBH TRIPATHI
+  </text>
+
+  <!-- Subtitle -->
+  <text x="480" y="176" text-anchor="middle" fill="#C9A45C"
+    font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="400" letter-spacing="4">
+    FULL-STACK &amp; SECURITY DEVELOPER
+  </text>
+
+  <!-- Divider hairline -->
+  <line x1="330" y1="196" x2="630" y2="196" stroke="url(#goldLine)" stroke-width="0.9"/>
+
+  <!-- Quote -->
+  <text x="480" y="226" text-anchor="middle" fill="#EDE6DA" fill-opacity="0.86"
+    font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" letter-spacing="1.2">
+    “Not giving up is my magic.”
+  </text>
+
+  <!-- Side coordinate marks -->
+  <text x="46" y="145" fill="#C9A45C" fill-opacity="0.45" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="2">MUM</text>
+  <text x="914" y="145" text-anchor="end" fill="#C9A45C" fill-opacity="0.45" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="2">2027</text>
+</svg>
