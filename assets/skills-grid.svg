@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 204" width="100%" role="img" aria-label="Skills grid: HTML5, CSS3, JavaScript, TypeScript, Next.js, Web Crypto, Git, Vercel">
+  <rect x="2" y="2" width="956" height="200" rx="10" fill="#0B0A0D" stroke="#C9A45C" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Row 1 -->
+  <g transform="translate(22, 22)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#D7263D"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">MARKUP</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">HTML5</text>
+  </g>
+  <g transform="translate(254, 22)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#D7263D"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">STYLING</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">CSS3</text>
+  </g>
+  <g transform="translate(486, 22)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#D7263D"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">LANGUAGE</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">JavaScript</text>
+  </g>
+  <g transform="translate(718, 22)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#D7263D"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">LANGUAGE</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">TypeScript</text>
+  </g>
+  <!-- Row 2 -->
+  <g transform="translate(22, 110)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#C9A45C"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">FRAMEWORK</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">Next.js</text>
+  </g>
+  <g transform="translate(254, 110)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#D7263D"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">SECURITY</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">Web Crypto</text>
+  </g>
+  <g transform="translate(486, 110)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#C9A45C"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">VERSION CTRL</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">Git</text>
+  </g>
+  <g transform="translate(718, 110)">
+    <rect width="218" height="72" rx="6" fill="#16131A" stroke="#C9A45C" stroke-opacity="0.5" stroke-width="0.9"/>
+    <rect x="0" y="18" width="3" height="36" rx="1.5" fill="#C9A45C"/>
+    <text x="20" y="30" fill="#C9A45C" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.6">DEPLOYMENT</text>
+    <text x="20" y="54" fill="#EDE6DA" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">Vercel</text>
+  </g>
+</svg>
