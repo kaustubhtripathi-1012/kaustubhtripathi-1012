@@ -844,8 +844,36 @@
   <script>
     (function () {
       const l = document.getElementById("gif-loader");
-      if (!l || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.body.classList.remove("is-loading"); l?.remove(); return; }
-      setTimeout(() => { l.classList.add("is-done"); document.body.classList.remove("is-loading"); setTimeout(() => l.remove(), 550); }, 2600);
+      if (!l || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.body.classList.remove("is-loading");
+        l?.remove();
+        return;
+      }
+      const GIF_DURATION = 3500; // Exact: 35 frames x 100ms
+      const FADE_MS = 600;       // Matches .gif-loader CSS transition
+      let finished = false;
+      const finish = () => {
+        if (finished) return;
+        finished = true;
+        l.classList.add("is-done");
+        document.body.classList.remove("is-loading");
+        setTimeout(() => l.remove(), FADE_MS);
+      };
+      const img = l.querySelector("img");
+      let started = false;
+      const begin = () => {
+        if (started) return;
+        started = true;
+        setTimeout(finish, GIF_DURATION);
+      };
+      if (img && img.complete && img.naturalWidth > 0) {
+        begin();
+      } else {
+        img?.addEventListener("load", begin, { once: true });
+        img?.addEventListener("error", finish, { once: true });
+        setTimeout(begin, 1500);
+      }
+      setTimeout(finish, GIF_DURATION + 3000);
     })();
     const btn = document.querySelector(".menu-toggle"), nav = document.getElementById("primary-nav");
     const setOpen = (o) => { btn?.setAttribute("aria-expanded", String(o)); nav?.classList.toggle("is-open", o); };
