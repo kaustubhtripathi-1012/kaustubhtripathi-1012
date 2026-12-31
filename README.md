@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://kaustubhtripathi-1012.vercel.app/">
+    <img src="./images/header.svg" alt="Kaustubh Tripathi — Five-Leaf Developer Grimoire" width="100%" />
+  </a>
+</p>
+
 <div align="left">
 
 <p>

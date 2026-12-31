@@ -251,46 +251,48 @@ body.is-loading {
 .gif-loader {
   position: fixed;
   inset: 0;
-  width: 100%;
+  width: 100vw;
   height: 100dvh;
   z-index: 9999;
   background-color: #101116;
-  background-image: radial-gradient(circle at 50% 48%, rgba(125, 23, 40, 0.24) 0%, #101116 68%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: clamp(1rem, 4vw, 2.5rem);
+  overflow: hidden;
   transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), visibility 600ms ease;
 }
 
 .gif-loader-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.9rem;
+  position: relative;
   width: 100%;
-  max-width: 640px;
+  height: 100%;
 }
 
 .gif-loader img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  height: auto;
-  max-height: 68dvh;
-  aspect-ratio: 504 / 332;
-  object-fit: contain;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--color-border-strong);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72), 0 0 42px rgba(125, 23, 40, 0.3);
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .gif-loader-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: max(1.5rem, env(safe-area-inset-bottom));
+  z-index: 2;
+  margin: 0;
+  padding: 0 1rem;
   font-family: var(--font-mono);
-  font-size: clamp(0.7rem, 2vw, 0.78rem);
-  letter-spacing: 0.14em;
+  font-size: clamp(0.7rem, 2vw, 0.82rem);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--color-gold);
+  color: var(--color-gold-bright);
   text-align: center;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.95);
 }
 
 .gif-loader.is-done {
@@ -1482,11 +1484,5 @@ body.is-loading {
   .skill-search {
     width: 100%;
     min-width: 0;
-  }
-
-  .gif-loader img {
-    max-width: 504px;
-    max-height: 58dvh;
-    border-radius: 12px;
   }
 }
