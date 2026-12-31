@@ -416,43 +416,6 @@ body.is-loading {
   flex-shrink: 0;
 }
 
-.theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.18rem;
-  background: var(--color-chip-bg);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-}
-
-.theme-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  min-height: 1.95rem;
-  padding: 0.22rem 0.5rem;
-  background: transparent;
-  border: 0;
-  color: var(--color-ink-muted);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: background-color var(--transition), color var(--transition);
-}
-
-.theme-btn svg {
-  width: 0.88rem;
-  height: 0.88rem;
-}
-
-.theme-btn.is-active {
-  background: var(--color-crimson);
-  color: #eeeae2;
-}
-
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -1455,10 +1418,6 @@ body.is-loading {
 
   .menu-toggle {
     display: flex;
-  }
-
-  .theme-btn-label {
-    display: none;
   }
 
   .nav-links {

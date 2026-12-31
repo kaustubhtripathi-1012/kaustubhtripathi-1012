@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Kaustubh Tripathi — Software Developer | Web Development | Application Security — Five-Leaf Developer Grimoire">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0A0F" />
+      <stop offset="52%" stop-color="#101116" />
+      <stop offset="100%" stop-color="#191A21" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6CFA3" />
+      <stop offset="50%" stop-color="#C5A46D" />
+      <stop offset="100%" stop-color="#8C6A32" />
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D1728" />
+      <stop offset="55%" stop-color="#B0223A" />
+      <stop offset="100%" stop-color="#C5A46D" />
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C5A46D" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#7D1728" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0B0A0F" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#7D1728" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B0A0F" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#C5A46D" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <clipPath id="bannerClip">
+      <rect width="1200" height="300" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: 700;
+      font-size: 50px;
+      letter-spacing: 3.5px;
+      fill: #EEEAE2;
+    }
+    .gold {
+      fill: url(#goldGrad);
+    }
+    .sub {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 3.6px;
+      fill: #A8A8B0;
+    }
+    .quote {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 1px;
+      fill: #C5A46D;
+    }
+    .mono {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 12px;
+      letter-spacing: 2.8px;
+      fill: #C5A46D;
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(1480px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes drift1 {
+      0%, 100% { transform: translateY(0px); opacity: 0.45; }
+      50% { transform: translateY(-14px); opacity: 0.9; }
+    }
+    @keyframes drift2 {
+      0%, 100% { transform: translateY(0px); opacity: 0.35; }
+      50% { transform: translateY(12px); opacity: 0.8; }
+    }
+    @keyframes barFill {
+      0% { width: 0px; }
+      65% { width: 320px; }
+      90% { width: 320px; }
+      100% { width: 0px; }
+    }
+    .scan-bar { animation: sweep 5.2s linear infinite; }
+    .status-dot { animation: pulse 2.2s ease-in-out infinite; }
+    .seal-ring { transform-origin: 1020px 150px; animation: spin 18s linear infinite; }
+    .seal-ring-rev { transform-origin: 1020px 150px; animation: spin 12s linear infinite reverse; }
+    .p1 { animation: drift1 5.4s ease-in-out infinite; }
+    .p2 { animation: drift2 6.8s ease-in-out infinite; }
+    .p3 { animation: drift1 7.6s ease-in-out infinite; }
+    .load-fill { animation: barFill 5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Background Layers -->
+    <rect width="1200" height="300" fill="url(#bgGrad)" />
+    <rect width="1200" height="300" fill="url(#grid)" />
+    <rect width="1200" height="300" fill="url(#glowLeft)" />
+    <rect width="1200" height="300" fill="url(#glowRight)" />
+
+    <!-- Subtle anti-magic crimson ink slash accents -->
+    <path d="M 52 252 Q 410 236 790 250 L 760 255 Q 410 244 65 256 Z" fill="url(#crimsonGrad)" opacity="0.38" />
+    <path d="M 880 34 L 1150 20 L 1140 24 L 892 38 Z" fill="#7D1728" opacity="0.55" />
+
+    <!-- Sweeping gold sheen -->
+    <rect class="scan-bar" x="0" y="0" width="220" height="300" fill="url(#scanGrad)" />
+
+    <!-- Subtle drifting ember particles -->
+    <circle class="p1" cx="140" cy="64" r="2.2" fill="#C5A46D" />
+    <circle class="p2" cx="380" cy="240" r="2" fill="#B0223A" />
+    <circle class="p3" cx="620" cy="52" r="1.8" fill="#C5A46D" />
+    <circle class="p1" cx="760" cy="220" r="2.4" fill="#B0223A" />
+    <circle class="p2" cx="890" cy="78" r="1.9" fill="#EEEAE2" />
+    <circle class="p3" cx="1125" cy="242" r="2.2" fill="#C5A46D" />
+
+    <!-- Right-side Arcane Five-Leaf Clover Grimoire Seal -->
+    <g>
+      <circle class="seal-ring" cx="1020" cy="150" r="102" fill="none" stroke="#C5A46D" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="10 8" />
+      <circle class="seal-ring-rev" cx="1020" cy="150" r="82" fill="none" stroke="#B0223A" stroke-opacity="0.58" stroke-width="1.4" stroke-dasharray="5 6" />
+      <polygon class="seal-ring" points="1020,62 1108,150 1020,238 932,150" fill="none" stroke="#C5A46D" stroke-opacity="0.22" stroke-width="1" />
+      <circle cx="1020" cy="150" r="62" fill="#141118" fill-opacity="0.9" stroke="#C5A46D" stroke-opacity="0.65" stroke-width="1.2" />
+
+      <!-- Original Five-Leaf Clover Emblem -->
+      <g transform="translate(1020, 150)">
+        <g fill="#7D1728" stroke="#C5A46D" stroke-width="1.1">
+          <path d="M0,-42 C13,-24 14,-8 0,0 C-14,-8 -13,-24 0,-42 Z" />
+          <path d="M0,-42 C13,-24 14,-8 0,0 C-14,-8 -13,-24 0,-42 Z" transform="rotate(72)" />
+          <path d="M0,-42 C13,-24 14,-8 0,0 C-14,-8 -13,-24 0,-42 Z" transform="rotate(144)" />
+          <path d="M0,-42 C13,-24 14,-8 0,0 C-14,-8 -13,-24 0,-42 Z" transform="rotate(216)" />
+          <path d="M0,-42 C13,-24 14,-8 0,0 C-14,-8 -13,-24 0,-42 Z" transform="rotate(288)" />
+        </g>
+        <circle cx="0" cy="0" r="5" fill="#EEEAE2" />
+      </g>
+    </g>
+
+    <!-- Left Content -->
+    <g transform="translate(64, 0)">
+      <!-- Kicker Status Line -->
+      <circle class="status-dot" cx="8" cy="64" r="4.5" fill="#B0223A" />
+      <circle cx="8" cy="64" r="7.5" fill="none" stroke="#C5A46D" stroke-opacity="0.45" stroke-width="1" />
+      <text class="mono" x="26" y="68">FIVE-LEAF DEVELOPER GRIMOIRE · MUMBAI</text>
+
+      <!-- Main Name -->
+      <text class="title" x="0" y="132">KAUSTUBH <tspan class="gold">TRIPATHI</tspan></text>
+
+      <!-- Role Subtitle -->
+      <text class="sub" x="0" y="172">SOFTWARE DEVELOPER  |  WEB  |  APP SECURITY</text>
+
+      <!-- Quote -->
+      <text class="quote" x="0" y="206">“Not giving up is my magic.”</text>
+
+      <!-- Animated Progress Accent Bar -->
+      <rect x="0" y="226" width="320" height="4" rx="2" fill="#EEEAE2" fill-opacity="0.1" />
+      <rect class="load-fill" x="0" y="226" width="0" height="4" rx="2" fill="url(#crimsonGrad)" />
+
+      <!-- Bottom Meta -->
+      <text class="mono" x="0" y="264" fill-opacity="0.72" font-size="11">B.SC. CS · 2027 · OPEN TO INTERNSHIPS</text>
+    </g>
+
+    <!-- Outer & Corner Filigree Frame -->
+    <rect x="10" y="10" width="1180" height="280" rx="10" fill="none" stroke="#C5A46D" stroke-opacity="0.42" stroke-width="1" />
+    <rect x="18" y="18" width="1164" height="264" rx="7" fill="none" stroke="#C5A46D" stroke-opacity="0.16" stroke-width="0.8" />
+    <g fill="#C5A46D" opacity="0.78">
+      <polygon points="10,10 24,10 10,24" />
+      <polygon points="1190,10 1176,10 1190,24" />
+      <polygon points="10,290 24,290 10,276" />
+      <polygon points="1190,290 1176,290 1190,276" />
+    </g>
+  </g>
+</svg>

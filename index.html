@@ -50,15 +50,8 @@
   </script>
   <script>
     (function () {
-      try {
-        var saved = localStorage.getItem("kt-theme");
-        var theme = (saved === "light" || saved === "dark")
-          ? saved
-          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-        document.documentElement.dataset.theme = theme;
-      } catch (e) {
-        document.documentElement.dataset.theme = "dark";
-      }
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      document.documentElement.dataset.theme = mq.matches ? "dark" : "light";
     })();
   </script>
 </head>
@@ -99,21 +92,6 @@
       </ul>
 
       <div class="nav-controls">
-        <div class="theme-toggle" role="group" aria-label="Color theme">
-          <button type="button" class="theme-btn" data-set-theme="light" aria-label="Light theme" aria-pressed="false">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-            </svg>
-            <span class="theme-btn-label">Light</span>
-          </button>
-          <button type="button" class="theme-btn" data-set-theme="dark" aria-label="Dark theme" aria-pressed="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-            </svg>
-            <span class="theme-btn-label">Dark</span>
-          </button>
-        </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
           <span class="menu-bar" aria-hidden="true"></span>
           <span class="menu-bar" aria-hidden="true"></span>
@@ -814,19 +792,13 @@
     menuBtn?.addEventListener("click", () => setMenu(menuBtn.getAttribute("aria-expanded") !== "true"));
     navList?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
 
-    // Theme switching (persisted in localStorage)
-    const themeBtns = document.querySelectorAll("[data-set-theme]");
-    const applyTheme = (t, persist = false) => {
-      document.documentElement.dataset.theme = t;
-      themeBtns.forEach((b) => {
-        const active = b.dataset.setTheme === t;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-pressed", String(active));
-      });
-      if (persist) { try { localStorage.setItem("kt-theme", t); } catch {} }
+    // Follow system default color scheme automatically
+    const sysMq = window.matchMedia("(prefers-color-scheme: dark)");
+    const syncSystemTheme = () => {
+      document.documentElement.dataset.theme = sysMq.matches ? "dark" : "light";
     };
-    applyTheme(document.documentElement.dataset.theme || "dark");
-    themeBtns.forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme, true)));
+    syncSystemTheme();
+    sysMq.addEventListener?.("change", syncSystemTheme);
 
     // Scroll progress bar & active section indicator
     const progress = document.getElementById("scroll-progress");
