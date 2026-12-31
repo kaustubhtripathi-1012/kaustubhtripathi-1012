@@ -58,24 +58,6 @@
 | **Secure Shield** | AES-256-GCM Encryption Suite & Android Build | [Live Demo](https://kaustubhtripathi-1012.github.io/secure-encrypt-decrypt/) · [Source](https://github.com/kaustubhtripathi-1012/secure-encrypt-decrypt) |
 | **CipherVault** | Relational Message Vault & Verified Export | [Live Demo](https://kaustubhtripathi-1012.github.io/secure-platfrom/) · [Source](https://github.com/kaustubhtripathi-1012/secure-platfrom) |
 
----
-
-### GitHub Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaustubhtripathi-1012&show_icons=true&hide_title=true&hide_border=true&bg_color=08060a&text_color=c9bcc1&icon_color=dc2626&rank_icon=github">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=kaustubhtripathi-1012&show_icons=true&hide_title=true&hide_border=true&bg_color=ffffff&text_color=555555&icon_color=dc2626&rank_icon=github" alt="GitHub stats">
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kaustubhtripathi-1012&layout=compact&hide_title=true&hide_border=true&bg_color=08060a&text_color=c9bcc1">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs?username=kaustubhtripathi-1012&layout=compact&hide_title=true&hide_border=true&bg_color=ffffff&text_color=555555" alt="Top languages">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kaustubhtripathi-1012&hide_border=true&background=08060a&ring=dc2626&fire=d4a64a&currStreakLabel=d4a64a&sideLabels=c9bcc1&dates=8b7f84&currStreakNum=ffffff&sideNums=ffffff">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaustubhtripathi-1012&hide_border=true&background=ffffff&ring=dc2626&fire=d4a64a&currStreakLabel=dc2626&sideLabels=64748b&dates=94a3b8&currStreakNum=0f172a&sideNums=0f172a" alt="GitHub Streak">
-</picture>
 
 ---
 
